@@ -14,7 +14,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(os.path.join(HERE, "data.json"), encoding="utf-8"))
 OUT = "/home/user/my_utilties/interview/Interview_Inventory.xlsx"
-ASON = dt.date(2026, 11, 24)
+ASON = dt.date(2026, 11, 30)
 
 F = "Arial"
 NAVY, BAND2, BAND3, BAND4 = "1F3864", "2E75B6", "548235", "7030A0"
@@ -115,7 +115,7 @@ SUPPLIED = ["SL. No", "Source", "Date", "Skill Name", "Candidate Name", "Mobile 
             "Email ID", "Current Company", "Total Experience", "Relevant Experience",
             "Current Location", "Work Location", "Notice Period", "CTC", "ECTC", "Offers"]
 DERIVED = ["Hike %", "LWD (date)", "Days to LWD", "Availability", "Highest flag", "Open actions",
-           "Reported stage"]
+           "Reported stage", "Added on"]
 TRACK = ["Recommended role", "Resume on file", "Screening",
          "R1 date", "R1 panel", "R1 result", "R2 date", "R2 panel", "R2 result",
          "R3 date", "R3 panel", "R3 result", "Final date", "Final panel", "Final result",
@@ -179,6 +179,9 @@ for r, c in enumerate(sorted(D["C"], key=lambda x: x["sl"]), start=FIRST):
     stage = D.get("STAGE", {}).get(str(c["sl"])) or D.get("STAGE", {}).get(c["sl"])
     style(ws.cell(row=r, column=23, value=(stage or "No stage recorded")), halign="center",
           wrap=True, italic=(not stage), color=("808080" if not stage else "000000"))
+    # The day the row joined this list, which is not always the day the vendor
+    # sent it: the 27, 28 and 30 Nov submissions all arrived together.
+    style(ws.cell(row=r, column=24, value=c.get("addedOn", c["subDate"])), halign="center")
 
     for col in range(c3, last + 1):
         style(ws.cell(row=r, column=col), fill=GREY, wrap=True)
@@ -417,6 +420,10 @@ meas = [("Submitted 5 Sep 2026", '=COUNTIF(%s,"5-Sep-2026")' % RNG("Date")),
         ("Submitted 30 Oct 2026", '=COUNTIF(%s,"30-Oct-2026")' % RNG("Date")),
         ("Submitted 17 Nov 2026", '=COUNTIF(%s,"17-Nov-2026")' % RNG("Date")),
         ("Submitted 23 Nov 2026", '=COUNTIF(%s,"23-Nov-2026")' % RNG("Date")),
+        ("Submitted 27 Nov 2026", '=COUNTIF(%s,"27-Nov-2026")' % RNG("Date")),
+        ("Submitted 28 Nov 2026", '=COUNTIF(%s,"28-Nov-2026")' % RNG("Date")),
+        ("Submitted 30 Nov 2026", '=COUNTIF(%s,"30-Nov-2026")' % RNG("Date")),
+        ("Added to the list 30 Nov 2026", '=COUNTIF(%s,"30-Nov-2026")' % RNG("Added on")),
         ("CTC and ECTC captured", '=COUNT(%s)' % RNG("CTC")),
         ("Commercials not yet captured", '=$B$5-COUNT(%s)' % RNG("CTC")),
         ("Holding a competing offer", '=$B$5-COUNTIF(%s,"No")-COUNTIF(%s,"Not captured")' % (RNG("Offers"), RNG("Offers"))),

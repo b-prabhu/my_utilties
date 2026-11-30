@@ -9,7 +9,7 @@ Two deliverables that share one source of truth.
 | File | What it is |
 |---|---|
 | `pipeline_page.html` | The page: candidate list, filters, drawer, Round 1 sheet, export |
-| `pipeline_resumes.js` | All 50 resumes, transcribed into structured sections |
+| `pipeline_resumes.js` | All 61 resumes, transcribed into structured sections |
 | `pipeline_questions.js` | 90 Round 1 questions with expected answers, plus the per-candidate stream map |
 | `pipeline_fonts.js` | Poppins 400 and 500, subset to the glyphs the resumes use, base64 for jsPDF |
 | `pipeline_bundle.js` | Builds the candidate pack: the workbook and the typeset resume PDFs |
@@ -24,6 +24,19 @@ To run it outside Claude, keep the five together and rename the data files to
 `resumes.js`, `questions.js`, `fonts.js` and `bundle.js` — the page loads them by
 those names. Everything works
 locally except shared saving, which only exists inside the artifact.
+
+### Added on, and submitted by
+
+Two dates sit side by side. **Submitted by vendor** is the date on IKrux's own covering
+table. **Added on** is the day the row went on to this list, which is not always the same:
+the 27, 28 and 30 Nov submissions all reached the list together on the 30th. The `ADDED`
+map in `pipeline_page.html` carries the exceptions; everyone else is recorded as added on
+the day their batch arrived.
+
+Three ways to use it: the **Added on** facet in Refine, the **Added today** chip — which
+tracks the newest date in the data and relabels itself to `Added 30-Nov-2026` once the day
+passes — and **Most recently added** in the sort menu. The column is `Added On` in the
+export picker and column X of the workbook.
 
 ### Who is in play
 
@@ -96,18 +109,18 @@ their own view.
 - CTC, ECTC and Offered CTC are **INR lakhs per annum**; dates are `DD-MMM-YY`.
 - `Days to LWD` is negative once the last working day has passed, measured against the
   as-on date in `Summary!B4` — the single input cell.
-- Commercials are captured for all 50. Where a candidate gives a **notice period but no
+- Commercials are captured for all 61. Where a candidate gives a **notice period but no
   exit date**, availability reads "Notice period only" and shows the notice rather than
   pretending a date is known.
 
 ## Where the pipeline stands
 
-50 candidates, all from IKrux Engineering — 6 submitted 5-Sep-2026, 17 on 21-Sep-2026, 2 on
-8-Oct-2026, 5 on 22-Oct-2026, 3 on 23-Oct-2026, 4 on 30-Oct-2026, 9 on 17-Nov-2026 and 4 on
-23-Nov-2026. Seven roles: Technical Consultant, Technology Lead, Senior Software Engineer,
-Technical Project Manager, Process Manager, Application Support and Engineering Manager. 42 have a CV on file and a verdict against
-it. All 50 have a CV on file and a verdict against it. 160 open actions: 44 High, 73 Medium,
-43 Low.
+61 candidates, all from IKrux Engineering — 6 submitted 5-Sep-2026, 17 on 21-Sep-2026, 2 on
+8-Oct-2026, 5 on 22-Oct-2026, 3 on 23-Oct-2026, 4 on 30-Oct-2026, 9 on 17-Nov-2026, 4 on
+23-Nov-2026, 2 on 27-Nov-2026, 6 on 28-Nov-2026 and 3 on 30-Nov-2026. Seven roles: Technical
+Consultant, Technology Lead, Senior Software Engineer, Technical Project Manager, Process
+Manager, Application Support and Engineering Manager. All 61 have a CV on file and a verdict
+against it. 183 open actions.
 
 The 23-Oct row was headed `Technology Consultant`; confirmed as the same opening as Technical
 Consultant and merged into it. The band gap is still open (a109): SL 1–8 are 14–15 years at
@@ -129,13 +142,12 @@ Headline findings:
 - Of the two Technical Project Managers, **Saravana (24)** has a real delivery record but four
   employers since Dec 2022, and **Veena (25)** has 18 years on a stack with no .NET Core, no
   cloud and no containers, plus an unexplained 15-month gap.
-- The two Process Managers read the title differently. **Dinesh (26)** is a PMO running
+- The three Process Managers read the title differently. **Dinesh (26)** is a PMO running
   contract-to-cash at Cognizant, with two gaps on the CV and no process certification.
   **Sowdhamini (27)** is a BPO operations manager with a Lean Six Sigma Black Belt, five
   employers since Sep 2022 and roughly three years of the claimed ten missing from her CV.
-  They are not competing for the same job as written — settle what the role owns first.
-  **Lloyd (34)**, added on 30-Oct, is a third reading again: fifteen coherent years of project
-  and portfolio management, none of it over software.
+  **Lloyd (34)** is a third reading again: fifteen coherent years of project and portfolio
+  management, none of it over software. Settle what the role owns first.
 - **The Application Support slate is inverted.** Two of the three (**Aswani 28**, **Raj 30**) are
   full-stack developers by CV; only **Lavanya (29)** has a support record, and hers is a good
   one. All three ask 18–19 L against 7.3–8.5 L — hikes of 124% to 147%.
@@ -145,8 +157,6 @@ Headline findings:
   passed, against a 22 L expectation — he may already have started. Both his contact details
   on the row differ from his CV.
 - **Selva (32)** has been out of work since 30-Jan-2026, the longest break in the pipeline.
-- **Nirosha (33)** has the cleanest CV of the later batches — no gaps, no contradictions, contact
-  details that match — against a 125% ask.
 - Two recorded spans are badly wrong in opposite directions: **Dinesh Sethupathy (37)** is
   recorded at 15 years where his CV says 9 and the dates give 10.2, and **Thouseef (36)** at
   12 where his CV says 15+ and the dates give 16.
@@ -157,17 +167,33 @@ Headline findings:
   **Ramkumar (46)** is submitted as a .NET consultant on 8 years where the .NET is four.
   **Vinodh (42)** is recorded at 15 years where his own dates give 19.6. **Archana (45)** asks
   a 92% hike and is Bengaluru-based throughout.
-- **Arunachalam (41)** and **Amirtha (43)**, whose CVs arrived a day later, are the two
-  strongest submissions in the pipeline. He has six and a half years actually leading, a
-  DB2-to-PostgreSQL migration and an on-prem-to-Azure modernisation he owned, and a row that
-  agrees with his CV on every field. She runs delivery governance for 152 analysts across
-  three countries, turned an SLA breach to full compliance in twelve months, and asks 11 L.
+- **Arunachalam (41)** and **Amirtha (43)** are two of the strongest submissions in the
+  pipeline. He has six and a half years actually leading, a DB2-to-PostgreSQL migration and an
+  on-prem-to-Azure modernisation he owned, and a row that agrees with his CV on every field.
+  She runs delivery governance for 152 analysts across three countries, turned an SLA breach
+  to full compliance in twelve months, and asks 11 L.
+- **Dhanaraj (40)** brings PKI and certificate-lifecycle work that nobody else here has — an
+  enterprise Certificate Authority platform, X.509 and CSR automation, OpenSSL certificate
+  authentication — and his row is accurate on every field. He has been out since March and
+  asks an 11% hike.
 - **The first Engineering Manager slate (47–50) misses the stack.** None of the four has the
   Java plus Azure combination the JD names: Sivacharan and Karky are AWS, Viswanathan has no
   cloud at all, and only Dinesh Ramadoss has Azure — and he has been out of work eighteen and
-  a half months, the longest break in the pipeline. Either the Azure requirement relaxes and
-  IKrux is told, or it is a hard filter and they are screening on something else. Action a160.
-- **Dhanaraj (40)**, whose CV arrived last, brings PKI and certificate-lifecycle work that
-  nobody else here has — an enterprise Certificate Authority platform, X.509 and CSR
-  automation, OpenSSL certificate authentication — and his row is accurate on every field.
-  He has been out since March and asks an 11% hike.
+  a half months. Either the Azure requirement relaxes and IKrux is told, or it is a hard
+  filter and they are screening on something else. Action a160.
+- **The second Engineering Manager slate (55–58) is closer but still not on it.**
+  **Joe Mano (57)** is the nearest fit yet — eleven years leading, a ten-member team, Java with
+  both Azure and AWS — but has been out of work seventeen months. **Sakthivelan (56)** has
+  eleven years of solid Java delivery and led a team of two. **Ayyanar (55)** is a strong
+  frontend lead at seven years ten months, about four short of the JD. **Rameshkumar (58)** is
+  a mobile delivery lead against a server-side brief, and his CV still carries a placeholder
+  email address.
+- **Praveen Kumar (52)**, **Arul Prabhakaran (54)** and **Mathumitha (59)** are the matches in
+  the 27–30 Nov batches. Arul has the most substantial agentic AI work in the pipeline —
+  a LangChain.js validation framework driving Playwright, and an LLM scripting assistant with
+  its own evaluation harness.
+- **Omprakash (61)** has three consecutive staffing placements of decreasing length —
+  four years, then eight months, then three — with four-month gaps between them.
+- **Seven of the eleven candidates in the 27–30 Nov batches have a CV location that differs
+  from the row** — Chennai, Namakkal, Bengaluru or Madurai against a recorded Coimbatore.
+  That is now the single most repeated error in IKrux submissions (a183).

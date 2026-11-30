@@ -517,7 +517,7 @@
     <div class="mark" aria-hidden="true">CT</div>
     <div class="brand">
       <h1>Certainti Hiring Portal</h1>
-      <p>IKrux Engineering &middot; 50 candidates &middot; submitted 5 Sep 2026 through 23 Nov 2026</p>
+      <p>IKrux Engineering &middot; 61 candidates &middot; submitted 5 Sep 2026 through 30 Nov 2026</p>
     </div>
     <div class="mtools">
       <div class="asof">As on<b id="asof">&mdash;</b></div>
@@ -549,6 +549,7 @@
       <button class="chip" id="cvonly" aria-pressed="false">Resume on file</button>
       <button class="chip" id="flagonly" aria-pressed="false">Flagged</button>
       <button class="chip" id="inplay" aria-pressed="false">In play</button>
+      <button class="chip" id="justadded" aria-pressed="false">Latest additions</button>
       <button class="chip" id="stagebtn" aria-pressed="false" aria-expanded="false" aria-controls="stagepanel">Edit in play</button>
       <button class="chip" id="exportbtn" aria-pressed="false" aria-expanded="false" aria-controls="exportpanel">Export</button>
       <div class="seg" role="group" aria-label="List density">
@@ -557,6 +558,7 @@
       </div>
       <select class="sortsel" id="sort" aria-label="Sort candidates">
         <option value="sl">Submission order</option>
+        <option value="added">Most recently added</option>
         <option value="avail">Soonest available</option>
         <option value="ectc">Highest expectation</option>
         <option value="hike">Largest hike</option>
@@ -617,6 +619,13 @@
   /* ===================== source data ===================== */
   var ROLES = ["Technical Consultant","Technology Lead","Senior Software Engineer","Technical Project Manager",
                "Process Manager","Application Support","Engineering Manager"];
+  /* The date a row went on to this list, which is not always the date IKrux
+     sent it. Where they differ the entry below wins; everyone else is recorded
+     as added on the day their batch arrived. The 27, 28 and 30 Nov submissions
+     all reached the list together on the 30th. */
+  var ADDED = {51:"30-Nov-2026", 52:"30-Nov-2026", 53:"30-Nov-2026", 54:"30-Nov-2026",
+               55:"30-Nov-2026", 56:"30-Nov-2026", 57:"30-Nov-2026", 58:"30-Nov-2026",
+               59:"30-Nov-2026", 60:"30-Nov-2026", 61:"30-Nov-2026"};
   var C = [
     [1,0,"Jeganagan Murugesan","9940641190","jeganagan@gmail.com","L&T Infotech","14 Years",
      ".Net 14 Years | React 3 Years | Cloud 3 Years | Lead 4 Years | AI 2 Years | Client Interaction 10 Years",
@@ -763,19 +772,69 @@
     [49,6,"Viswanathan M","9952999823","viswanathan.valarmathi@gmail.com","Hapag-Lloyd Technology","15 Years",
      "Not captured","Coimbatore","LWD : 9-Dec-26","2026-12-09",29,32,""],
     [50,6,"Karky Perumal","7904656738","karky.techie@gmail.com","Pasonet Technologies Pvt Ltd","17 Years",
-     "Not captured","Coimbatore","LWD : 30-Nov-26","2026-11-30",24,28,""]
+     "Not captured","Coimbatore","LWD : 30-Nov-26","2026-11-30",24,28,""],
+
+    /* IKrux submissions of 27, 28 and 30 Nov 2026, all added to the list on
+       30 Nov. No Relevant Experience or Offers column on any of the three. */
+    [51,2,"Rahul G","9500660173","itsrahulg1.in@gmail.com","Ornext Technology Solutions","5 Years",
+     "Not captured","Coimbatore","LWD : 4-Dec-26","2026-12-04",7.5,12,""],
+    [52,2,"Praveen Kumar","9894733015","praveenkumarspk777@gmail.com","Responsive (RFPIO)","7 Years",
+     "Not captured","Coimbatore","LWD : 30-Oct-26","2026-10-30",17,23,""],
+    [53,2,"Ajith Kumar","8344385592","ajithkishore06@gmail.com","Corent Technology Pvt. Ltd.","4.6 Years",
+     "Not captured","Chennai","LWD : 13-Apr-26","2026-04-13",7.8,13,""],
+    [54,2,"Arul Prabhakaran","7339219884","arulfullstack@gmail.com","Esko Graphics Pvt Ltd","7.3 Years",
+     "Not captured","Coimbatore","LWD : 30-Sep-26","2026-09-30",16,24,""],
+    [55,6,"Ayyanar M","9524348656","ayyanar.murugesan6499@gmail.com","Profit.co","7.8 Years",
+     "Not captured","Madurai","LWD : 30-Oct-26","2026-10-30",22,25,""],
+    [56,6,"Sakthivelan E","9944846303","sakthivelanmallika@gmail.com","Kuwy Technology Service","11.10 Years",
+     "Not captured","Chennai","LWD : 30-Sep-26","2026-09-30",22.5,28,""],
+    [57,6,"Joe Mano Naveen Xavier","9944022363","jmnaveenx@gmail.com","BI Worldwide","18 Years",
+     "Not captured","Coimbatore","LWD : 30-Jun-25","2025-06-30",31,34,""],
+    [58,6,"Rameshkumar P","9952267388","rameshraja.lakshman@gmail.com","Mindsprit","14 Years",
+     "Not captured","Coimbatore","LWD : 20-Dec-26","2026-12-20",30,34,""],
+    [59,2,"Mathumitha P","8675160716","mathumathumitha133@gmail.com","Zuci Systems India","7.4 Years",
+     "Not captured","Coimbatore","LWD : 30-Nov-26","2026-11-30",16,20,""],
+    [60,2,"Sriram Dhanasekar","6374161059","sriramdhn1998@gmail.com","Nagarro Enterprises","5 Years",
+     "Not captured","Coimbatore","LWD : 7-Dec-26","2026-12-07",16,20,""],
+    [61,2,"Omprakash A","8608777886","a.omprakash0107@gmail.com","TeamLease Services Ltd. (Client: Cognizant)","5.2 Years",
+     "Not captured","Coimbatore","LWD : 14-Jul-26","2026-07-14",12,18,""]
   ].map(function(r){
+    var sub = (r[0] <= 17 ? "21-Sep-2026" : r[0] <= 23 ? "5-Sep-2026"
+               : r[0] <= 25 ? "8-Oct-2026" : r[0] <= 30 ? "22-Oct-2026"
+               : r[0] <= 33 ? "23-Oct-2026" : r[0] <= 37 ? "30-Oct-2026"
+               : r[0] <= 46 ? "17-Nov-2026" : r[0] <= 50 ? "23-Nov-2026"
+               : r[0] <= 52 ? "27-Nov-2026" : r[0] <= 58 ? "28-Nov-2026"
+               : "30-Nov-2026");
     return {sl:r[0], role:ROLES[r[1]], name:r[2], mobile:r[3], email:r[4], company:r[5],
             totalExp:r[6], relExp:r[7], curLoc:r[8], notice:r[9], lwd:r[10],
             ctc:r[11], ectc:r[12], offers:r[13],
             src:"IKrux Engineering",
-            subDate:(r[0] <= 17 ? "21-Sep-2026" : r[0] <= 23 ? "5-Sep-2026"
-                     : r[0] <= 25 ? "8-Oct-2026" : r[0] <= 30 ? "22-Oct-2026"
-                     : r[0] <= 33 ? "23-Oct-2026" : r[0] <= 37 ? "30-Oct-2026"
-                     : r[0] <= 46 ? "17-Nov-2026" : "23-Nov-2026")};
+            subDate:sub, addedOn:(ADDED[r[0]] || sub)};
   }).sort(function(a, b){ return a.sl - b.sl; });
 
   var VERDICT = {
+    51:{k:"caution", h:"Five clean years, but the CV and the row disagree on where he works",
+       t:"Five and a quarter years with no gaps: HCL Tech from Aug 2021, then Ornext from Aug 2024, both on Java and Spring Boot microservices with React on the front. Recent work is a telecom network monitoring and service assurance platform \u2014 Kafka streaming of fault events and performance metrics for near real-time outage detection, REST APIs behind an API Gateway, AWS SNS alerting to NOC teams, and a React dashboard over it, deployed on Docker and Kubernetes through Jenkins. Before that an enterprise transaction processing system on Kafka and PostgreSQL. AWS Solutions Architect Associate, though through Udemy rather than Amazon. Two things to settle. His CV places the Ornext role in Bengaluru while the row and his own header say Coimbatore, so where he actually sits is unclear. And 7.5 L to 12 L is a 60% ask on five years."},
+    52:{k:"match", h:"Clean seven years, modern work, and the most modest ask of the pair",
+       t:"Seven years with no gaps and a straight line through them: Cognizant from Aug 2019, Accenture from Dec 2022, Responsive (RFPIO) since Feb 2026. All of it Java and Spring Boot microservices with React on the front, across banking and now an RFP platform where he owns the guided module end to end and reports a 40% processing improvement. React state management, Jenkins and Docker deployment, on-call production support, and mentoring junior developers. He uses Cursor, Codex and Claude in daily development and says so plainly rather than listing GenAI as a skill. Three internal awards in three consecutive years. The caveat is scale rather than substance: this is strong individual contribution with mentoring, not team ownership. 17 L to 23 L is a 35% ask."},
+    53:{k:"caution", h:"One employer, one platform, and out since April",
+       t:"Four years and seven months at Corent Technology, all of it on ComPaaS, a cloud optimisation and advisory platform for Kyndryl and IBM \u2014 Java and Spring Boot REST APIs with React and Material UI on the front, MySQL and MongoDB behind, deployed across GCP Compute Engine and AWS EC2. Multi-cloud synchronisation to find unused and underutilised resources is genuinely useful work. The span matches the row exactly. Three things to weigh. He has been out since 13 April, around seven and a half months. His CV places him in Namakkal, not the Chennai the row records. And there is a fourteen-month gap between his 2020 degree and his first role in Sep 2021, which may be the pandemic but is unexplained. One employer and essentially one product means no exposure to a second engineering culture. 7.8 L to 13 L is a 67% ask."},
+    54:{k:"match", h:"The most substantial agentic AI work in the pipeline",
+       t:"Seven years and three months with no gaps, and a row that matches the CV on span, location and exit date. Five and a half years at Rytways owning the lifecycle from requirements through production support, then Esko Graphics from Jan 2025 on enterprise application features across Java microservices and React with TypeScript. What distinguishes him is the AI engineering, which is built rather than listed: an agentic framework on LangChain.js that generates validation scenarios from configuration inputs, with human-in-the-loop approval before execution, skill generation that maps test strategies to UI locators by extracting frontend metadata into XPaths and element IDs, and Playwright and Electron driving execution with screenshots and logs. Alongside it an LLM scripting assistant grounded in structured API specifications, with a Java evaluation framework that scores generated output on syntax, type correctness and error handling. He also says the framework is still in development rather than implying it shipped. One open question: his M.Tech from BIT Mesra is dated 2015 and his first listed role starts Jun 2019, so four years are unaccounted for."},
+    55:{k:"caution", h:"A strong frontend lead, four years short of the brief",
+       t:"Seven years and ten months, no gaps, and the row matches the CV exactly. Five and a half years at Profit.co as Engineering Lead guiding eight frontend engineers at a reported 95% sprint completion, with real engineering behind the title: an Angular v14 to v22 upgrade, build time cut from 40 minutes to 16, initial load and bundle size reduced, a Bootstrap to Tailwind migration, reusable pluggable components, CI/CD, and AI integration with streaming responses and prompt strategies for code review and generation. He owned full-stack delivery for DataCore including Node.js services. Two things against the Engineering Manager brief. The JD sets twelve years with four leading; he has seven years ten months in total, so he is roughly four years short on the overall span even though the leading is real. And he is a frontend specialist \u2014 Angular from v7 to v22 is the spine of the CV, with Spring Boot REST APIs secondary and no Azure anywhere. He is in Madurai for a Coimbatore role."},
+    56:{k:"caution", h:"Solid Java delivery, but the team was two people",
+       t:"Just under twelve years of employed time and a broad Java record: four and a half years at TCS on Boeing manufacturing systems, iLink on AT&T Autoforms, then five years at CGI across three engagements \u2014 Orinoco middleware and a Tibco to SOAP-over-JMS migration, Fiserv terminal management with Spring Batch and Artemis queues, and a US government ERP on Java 17 with Elasticsearch. Kubernetes and OpenShift throughout, Azure Fundamentals and Certified Scrum Master in 2022, OCJP in 2015. Three things against an Engineering Manager brief. His leading is explicitly \u2018a development team of 2 people\u2019 at CGI and team coordination at Kuwy, which is a long way from owning a team. There is a three-year-ten-month gap between TCS ending Aug 2015 and iLink starting Jun 2019, most of which his 2016\u20132018 MBA accounts for, leaving about eighteen months that it does not. And the row gives an LWD of 30 Sep 2026 while his CV shows Kuwy as current, which would make that stint five months either way."},
+    57:{k:"caution", h:"The closest fit to the brief so far, seventeen months out of work",
+       t:"On the brief itself this is the best match yet. Seventeen and a half years, four employers, no gaps until the current one: Cognizant, IBM, seven and a half years at Ford as Product and Engineering Delivery Lead directing teams across India, the US and Germany, then three and a half years at BI Worldwide as Engineering Manager owning a ten-member cross-functional team \u2014 hiring, onboarding, mentoring, performance management and career development, named explicitly rather than implied. Roughly eleven years of leading against the four the JD asks for. He has both Azure and AWS with Java and Spring Boot, led PCF and WebSphere cloud migration at Ford, and reports 95% on-time delivery and a 20% reduction in production incidents. He is also honest about the Azure Data Engineering stack \u2014 ADF, ADLS Gen2, Databricks, PySpark \u2014 labelling it exposure rather than delivery. The problem is the date: BI Worldwide ended 30 Jun 2025, so he has been out of work around seventeen months, and asks 34 L on the back of it. His CV header also says Chennai where the row says Coimbatore."},
+    58:{k:"risk", h:"A mobile delivery lead against a server-side brief, with a placeholder on the CV",
+       t:"Fourteen years and two months, essentially no gaps, and nearly eight of them at MindSprint as Delivery Lead on enterprise digital transformation for a global agri-business \u2014 estimation, sprint planning, backlog, risk, UAT and release readiness, with root-cause analysis and data reconciliation across connected applications, SAP integration, and three internal awards in 2024 and 2025. The delivery management is real. The fit is not. His engineering is mobile: Android in Java and Kotlin, iOS, React Native, hybrid apps, offline-first data capture, GNSS and QGIS geospatial work. Spring Boot, AWS, Azure, Docker and Kubernetes appear in the skills list and in no project description, which against a Java and Azure brief is the gap that matters. Two further things. His CV header reads Bengaluru where the row says Coimbatore. And the contact line still carries the template placeholder your.email@example.com, which on an Engineering Manager CV is worth noticing."},
+    59:{k:"match", h:"Exact span, clean record, modest ask",
+       t:"Seven years and five months across two employers with no gaps, and the row matches the CV on the span to the month. Nearly six years at Zuci Systems on a digital gold and silver trading platform \u2014 Java 11 and Spring Boot microservices for inventory, pricing, payment, redemption and transaction processing, secure REST APIs, JWT with OTP verification and role-based access control, third-party payment and marketplace integration across GPay, PhonePe, Paytm, Amazon and Flipkart, and logistics partners on scheduled CRON processing. Before that ERP modules for seafood processing from catchment to delivery. Docker, Kubernetes and Kafka, with Professional Scrum Master I. Her last working day is today, so she is available now, and 16 L to 20 L is a 25% ask \u2014 among the most modest in the pipeline. One note: her CV gives Chennai where the row says Coimbatore."},
+    60:{k:"caution", h:"Real recent RAG work, with earlier AI claims that read as exploration",
+       t:"Five and a half years, no gaps, two employers: Accenture from May 2021 across a business insight app, a chatbot platform and a healthcare mobile application, then Nagarro since Sep 2025 on the Emirates NBD digital banking platform. The current work is substantial \u2014 Spring Boot REST APIs behind Next.js and TypeScript, and an AI banking assistant on a retrieval-augmented architecture with document ingestion, chunking, embeddings, semantic retrieval and context injection, conversation memory in MongoDB and Redis, and guardrails and response validation to hold down unsupported answers. Two cautions. Read the Accenture AI bullets closely: they say \u2018explored\u2019, \u2018designed concepts for\u2019 and \u2018extended toward\u2019, so the delivered LLM work is about a year at Nagarro rather than the four the CV\u2019s shape suggests. And his CV gives Chennai and sriramdhnskr1998@gmail.com where the row gives Coimbatore and sriramdhn1998@gmail.com \u2014 a different address, not a typo away."},
+    61:{k:"risk", h:"Three staffing placements, each shorter than the last",
+       t:"Java and Spring Boot with React and Angular across banking, electronic benefit transfer, airline reservation and e-commerce \u2014 secure REST APIs, JWT and OAuth2, Spring Cloud microservices with Eureka, API Gateway and Config Server, and work across MySQL, Oracle and Tandem. For five years the technical range is reasonable. The employment shape is the problem. All three of his roles are staffing placements onto someone else\u2019s client \u2014 Machine Vogue for four years on Southwest and Volaris, E-Solutions for eight months on FIS Global, TeamLease for three months on Cognizant \u2014 each engagement shorter than the one before, with four-month gaps between them, and he has been out since 14 July, about four and a half months. His CV says 4.11 years where the row says 5.2. He is in Chennai, though he lists Coimbatore among his preferred locations and says he will relocate. 12 L to 18 L is a 50% ask."},
     47:{k:"caution", h:"Excellent engineer, eighteen months a manager, and holding an offer",
        t:"The strongest current engineering on this slate. At Cognizant since Mar 2025 he has built an expense management microservice on hexagonal architecture integrating 10+ partner systems, an event-driven Kafka pipeline using the outbox pattern and CloudEvents with idempotent processing, a configurable multi-step orchestration engine with centralised error handling and retries, and a federated GraphQL API on Netflix DGS \u2014 plus Gemini 2.0 Flash Vision for receipt parsing, SAP Concur bidirectional sync, and CI/CD through Jenkins, Docker, Kubernetes and ArgoCD at 85%+ coverage. Twelve and a half years with no gaps, all of it Java. Three things against the brief. His Engineering Manager title dates from Mar 2025, so the management is about eighteen months against the four years we set \u2014 everything before it was Senior Software Engineer, Associate and Senior Systems Engineer. His cloud is AWS throughout, with no Azure anywhere. And he already holds an offer at 34 L against a 36 L expectation on 28.5 L now, so there is almost nothing to bid with and his notice is already running to 15 December."},
     48:{k:"risk", h:"The best management record here, and eighteen months out of work",
@@ -914,6 +973,29 @@
     {id:"a52", sl:23, sev:"Medium", issue:"LWD of 30 Sep 2026 has passed, so he is already out.", act:"Confirm current status and availability."},
     {id:"a53", sl:23, sev:"Low", issue:"The row credits React: 2+ Years; the CV mentions React once, on a single pharmacy application.", act:"Verify the React depth if the role needs front-end work."},
     {id:"a54", sl:23, sev:"Low", issue:"Accenture is his only employer across all five years, and the degree is B.E. Mechatronics rather than computer science.", act:"Probe adaptability outside a single engineering culture; the CGPA of 8.97 and the Azure certification offset the degree."},
+    {id:"a161", sl:51, sev:"Medium", issue:"His CV places the Ornext role in Bengaluru while his own header and the row say Coimbatore.", act:"Confirm where he actually works from."},
+    {id:"a162", sl:51, sev:"Medium", issue:"7.5 L to 12 L is a 60% ask on five years.", act:"Establish what he would move for."},
+    {id:"a163", sl:53, sev:"High", issue:"His LWD of 13 Apr 2026 has passed, so he has been out around seven and a half months.", act:"Confirm what he has been doing since April."},
+    {id:"a164", sl:53, sev:"Medium", issue:"His CV places him in Namakkal; the row records Chennai, and the role is in Coimbatore.", act:"Confirm where he is and whether he will relocate."},
+    {id:"a165", sl:53, sev:"Low", issue:"Fourteen months between his 2020 degree and his first role in Sep 2021, and one employer on one product for the whole career.", act:"Ask about the gap, and probe adaptability outside a single platform."},
+    {id:"a166", sl:54, sev:"Medium", issue:"His M.Tech from BIT Mesra is dated 2015 but his first listed role starts Jun 2019 \u2014 four years unaccounted for.", act:"Ask him to account for them."},
+    {id:"a167", sl:55, sev:"High", issue:"Submitted as an Engineering Manager on seven years ten months total. The JD sets twelve years with four leading; his leading is real but the overall span is about four years short.", act:"Decide whether to see him at this level, or redirect him to a lead opening."},
+    {id:"a168", sl:55, sev:"Medium", issue:"He is a frontend specialist \u2014 Angular v7 to v22 is the spine of the CV, with Spring Boot secondary and no Azure anywhere.", act:"Decide whether this role can be filled by a frontend-weighted lead."},
+    {id:"a169", sl:55, sev:"Medium", issue:"He is in Madurai; the role is in Coimbatore.", act:"Confirm relocation."},
+    {id:"a170", sl:56, sev:"High", issue:"His leading is explicitly a team of two at CGI, against an Engineering Manager brief.", act:"Establish the largest team he has actually owned before booking a management panel."},
+    {id:"a171", sl:56, sev:"Medium", issue:"Three years ten months between TCS ending Aug 2015 and iLink starting Jun 2019; his 2016\u20132018 MBA covers most of it but not about eighteen months.", act:"Ask him to account for the remainder."},
+    {id:"a172", sl:56, sev:"Medium", issue:"The row gives an LWD of 30 Sep 2026 while his CV shows Kuwy as current \u2014 and either way that stint is about five months.", act:"Confirm his status, and ask why the move so soon."},
+    {id:"a173", sl:57, sev:"High", issue:"BI Worldwide ended 30 Jun 2025, so he has been out of work around seventeen months, and asks 34 L on the back of it.", act:"Establish what he has been doing since, and whether the number is grounded."},
+    {id:"a174", sl:57, sev:"Medium", issue:"His CV header says Chennai; the row records Coimbatore.", act:"Confirm where he is and whether he will relocate."},
+    {id:"a175", sl:58, sev:"High", issue:"His engineering is mobile \u2014 Android in Java and Kotlin, iOS, React Native, offline-first capture, GNSS and QGIS. Spring Boot, AWS, Azure, Docker and Kubernetes appear in the skills list and in no project description.", act:"Reconfirm the mapping with IKrux; this is a mobile delivery lead against a server-side brief."},
+    {id:"a176", sl:58, sev:"Medium", issue:"His CV header reads Bengaluru; the row says Coimbatore.", act:"Confirm where he is based."},
+    {id:"a177", sl:58, sev:"Low", issue:"His CV contact line still carries the template placeholder your.email@example.com.", act:"Worth noticing on an Engineering Manager CV; ask for a corrected copy."},
+    {id:"a178", sl:59, sev:"Low", issue:"Her CV gives Chennai; the row records Coimbatore. Her last working day is today, so she is available immediately.", act:"Confirm the location; move quickly given she is free now and asks only 25% more."},
+    {id:"a179", sl:60, sev:"Medium", issue:"His CV gives sriramdhnskr1998@gmail.com and Chennai; the row gives sriramdhn1998@gmail.com and Coimbatore. The addresses differ by more than a typo.", act:"Confirm which reaches him before anything is sent."},
+    {id:"a180", sl:60, sev:"Medium", issue:"His Accenture AI bullets say \u2018explored\u2019, \u2018designed concepts for\u2019 and \u2018extended toward\u2019, so the delivered LLM work is about a year at Nagarro rather than the four the CV\u2019s shape implies.", act:"Test the RAG work on the Nagarro project only."},
+    {id:"a181", sl:61, sev:"High", issue:"All three roles are staffing placements onto someone else\u2019s client \u2014 four years, then eight months, then three \u2014 with four-month gaps between them, and he has been out since 14 Jul 2026.", act:"Establish whether he is looking for a permanent seat or the next contract."},
+    {id:"a182", sl:61, sev:"Low", issue:"His CV says 4.11 years where the row says 5.2.", act:"Restate the span."},
+    {id:"a183", sl:null, sev:"Medium", issue:"Seven of the eleven candidates in the 27\u201330 Nov batches have a CV location that differs from the row \u2014 Chennai, Namakkal, Bengaluru or Madurai against a recorded Coimbatore. This is now the single most repeated error in IKrux submissions.", act:"Ask IKrux to take the location from the CV header rather than the employer office, and to record relocation willingness separately."},
     {id:"a147", sl:47, sev:"High", issue:"He holds an offer at 34 L against a 36 L expectation on 28.5 L now, and his notice runs to 15 Dec 2026.", act:"Decide this week or not at all. There is almost nothing to outbid with."},
     {id:"a148", sl:47, sev:"High", issue:"His Engineering Manager title dates from Mar 2025 \u2014 about eighteen months \u2014 against the four years of leading the JD sets. Everything before it was individual contributor.", act:"Probe the management substance hard in Round 3, or decide to hire him as a senior engineer instead."},
     {id:"a149", sl:47, sev:"Medium", issue:"His cloud is AWS throughout, with no Azure anywhere on the CV.", act:"Test whether the cloud depth transfers, per the JD."},
@@ -1059,6 +1141,14 @@
   var DAY = 864e5, MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
   var today = new Date(); today.setHours(0,0,0,0);
   function fmtDate(d){ return d.getDate() + " " + MON[d.getMonth()] + " " + d.getFullYear(); }
+  /* Sortable number from a "30-Nov-2026" label, so date facets and the date
+     sort read chronologically rather than alphabetically. */
+  function dayNum(s){
+    var m = /^(\d+)-([A-Za-z]{3})-(\d{4})$/.exec(s || "");
+    if (!m) return 0;
+    return (+m[3]) * 10000 + (MON.indexOf(m[2]) + 1) * 100 + (+m[1]);
+  }
+  var TODAY_LABEL = today.getDate() + "-" + MON[today.getMonth()] + "-" + today.getFullYear();
   function lakh(n){
     if (n == null) return "Not captured";
     return (Math.round(n*100)/100).toFixed(n % 1 ? 2 : 0) + " L";
@@ -1256,6 +1346,7 @@
     {g:"Submitted", k:"sl",       h:"SL. No",             v:function(c){ return c.sl; }},
     {g:"Submitted", k:"vendor",   h:"Vendor",             v:function(c){ return c.src; }},
     {g:"Submitted", k:"date",     h:"Date",               v:function(c){ return c.subDate; }},
+    {g:"Submitted", k:"addedOn",  h:"Added On",           v:function(c){ return c.addedOn; }},
     {g:"Submitted", k:"role",     h:"Skill Name (applied)", v:function(c){ return c.role; }},
     {g:"Submitted", k:"name",     h:"Candidate Name",     v:function(c){ return c.name; }},
     {g:"Submitted", k:"mobile",   h:"Mobile Number",      v:function(c){ return c.mobile; }},
@@ -1403,7 +1494,13 @@
     {key:"fExp",   label:"Total experience", get:function(c){ return c.fExp; },   opts:["Under 6 years","6 – 12 years","Over 12 years"]},
     {key:"fEctc",  label:"Expected CTC",     get:function(c){ return c.fEctc; },  opts:["Up to 15 L","15 – 25 L","Over 25 L","Not captured"]},
     {key:"fLoc",   label:"Current location", get:function(c){ return c.fLoc; },   opts:["Coimbatore","Chennai","Erode","Elsewhere"]},
-    {key:"batch",  label:"Submitted",        get:function(c){ return c.subDate; }, opts:["5-Sep-2026","21-Sep-2026","8-Oct-2026","22-Oct-2026","23-Oct-2026","30-Oct-2026","17-Nov-2026","23-Nov-2026"]},
+    {key:"added",  label:"Added on",         get:function(c){ return c.addedOn; },
+      opts:function(){
+        var seen = {};
+        C.forEach(function(c){ seen[c.addedOn] = 1; });
+        return Object.keys(seen).sort(function(a, b){ return dayNum(b) - dayNum(a); });
+      }},
+    {key:"batch",  label:"Submitted by vendor", get:function(c){ return c.subDate; }, opts:["5-Sep-2026","21-Sep-2026","8-Oct-2026","22-Oct-2026","23-Oct-2026","30-Oct-2026","17-Nov-2026","23-Nov-2026","27-Nov-2026","28-Nov-2026","30-Nov-2026"]},
     {key:"fFlag",  label:"Highest flag",     get:function(c){ return c.fFlag; },  opts:["High","Medium","Low","None"]},
     {key:"fOffer", label:"Competing offer",  get:function(c){ return c.fOffer; }, opts:["Holding an offer","None recorded","Not captured"]},
     {key:"fCv",    label:"Resume",           get:function(c){ return c.fCv; },    opts:["On file","Awaited"]},
@@ -1448,6 +1545,7 @@
   function visible(){
     var out = C.filter(function(c){ return passes(c, null); });
     out.sort(function(a, b){
+      if (sortBy === "added") return (dayNum(b.addedOn) - dayNum(a.addedOn)) || (b.sl - a.sl);
       if (sortBy === "name") return a.name.localeCompare(b.name);
       var NA = function(v){ return v == null ? -Infinity : v; };
       if (sortBy === "ectc") return NA(b.ectc) - NA(a.ectc);
@@ -1866,12 +1964,24 @@
     });
   }
 
-  /* The three shortcut chips are nothing but facet selections, so their lit
+  /* The newest date anything was added on. Computed rather than fixed, so the
+     Latest additions chip follows the next batch instead of going stale. */
+  function newestAdded(){
+    var d = "";
+    C.forEach(function(c){ if (dayNum(c.addedOn) > dayNum(d)) d = c.addedOn; });
+    return d;
+  }
+
+  /* The four shortcut chips are nothing but facet selections, so their lit
      state is read back from the facets. Unticking an option inside Refine then
      turns the chip off by itself. */
   function syncChips(){
+    var newest = newestAdded();
+    var jb = $("justadded");
+    if (jb) jb.textContent = (newest === TODAY_LABEL ? "Added today" : "Added " + newest);
     [["cvonly",   sel.fCv.indexOf("On file") > -1],
      ["flagonly", sel.fFlag.length === 3],
+     ["justadded", sel.added.length === 1 && sel.added[0] === newest],
      ["inplay",   sel.fStage.length === STAGE_OPTS.length]].forEach(function(p){
       var b = $(p[0]);
       if (b) b.setAttribute("aria-pressed", p[1] ? "true" : "false");
@@ -1986,7 +2096,8 @@
      ["Expected", c.ectc == null ? "Not captured"
                                  : lakh(c.ectc) + "   (+" + Math.round(c.hike * 100) + "%)"],
      ["Other offers", c.offers || "Not captured"],
-     ["Source", c.src + "  ·  " + c.subDate]
+     ["Source", c.src + "  ·  submitted " + c.subDate
+        + (c.addedOn === c.subDate ? "" : "  ·  added " + c.addedOn)]
     ].forEach(function(p){
       dl.appendChild(el("dt", null, p[0]));
       dl.appendChild(el("dd", null, p[1]));
@@ -2555,6 +2666,12 @@
   $("inplay").addEventListener("click", function(){
     var on = sel.fStage.length === STAGE_OPTS.length;
     sel.fStage = on ? [] : STAGE_OPTS.slice();
+    renderAll();
+  });
+  $("justadded").addEventListener("click", function(){
+    var newest = newestAdded();
+    var on = sel.added.length === 1 && sel.added[0] === newest;
+    sel.added = on ? [] : [newest];
     renderAll();
   });
 

@@ -2122,5 +2122,344 @@ var RESUMES = {
       "Contributed to the design and development of web and SaaS applications, and supported implementation across projects."]]
   ]},
   {h:"Certifications and education", b:[["p","AWS Certified Solutions Architect – Associate, January 2026. Certified ScrumMaster, Scrum Alliance. MBA — GLA University, 2014–2016, GPA 8. B.Tech — Anna University, 2002–2006, GPA 6."]]}
+]},
+
+51: {file:"Rahul_G.docx", title:"Java Full Stack Developer | Spring Boot · React · AWS",
+  contact:"Coimbatore, Tamil Nadu · +91 9500660173 · itsrahulg1.in@gmail.com",
+  sections:[
+  {h:"Summary", b:[["p","Java full stack developer with five-plus years in back-end development and scalable web applications, working in Java and Spring Boot for REST APIs and microservices, with React.js, Angular and JavaScript on the front. Databases across PostgreSQL, MySQL and SQL Server. Familiar with generative AI concepts and their practical application."]]},
+  {h:"Skills", b:[["kv",[
+    ["Languages","Java, JavaScript, TypeScript"],
+    ["Frameworks","Spring Boot, Spring MVC, Hibernate, JPA, React.js, REST APIs"],
+    ["Databases","MySQL, PostgreSQL, Cassandra"],
+    ["DevOps and cloud","AWS, Docker, Jenkins, CI/CD"],
+    ["Servers and tools","Apache Tomcat, IBM WebSphere, Git, Postman, Maven, JUnit, Mockito"]
+  ]]]},
+  {h:"Experience", b:[
+    ["job","Software Engineer","Ornext Technology Solutions, Bengaluru","Aug 2024 – present",[
+      "Built REST APIs in Java, Spring Boot and a microservice architecture supporting real-time features and dynamic data retrieval.",
+      "Developed reusable frontend code in HTML5, CSS3, JavaScript ES6+, Angular and React.",
+      "Used AWS Lambda and API Gateway for serverless authentication and data handling.",
+      "Conducted performance testing and optimisation of Spring Boot applications, and improved site performance through caching and reduced re-renders."]],
+    ["job","Senior Analyst","HCL Tech, Chennai","Aug 2021 – Jul 2024",[
+      "Designed and implemented REST APIs in Java and Spring Boot, and built microservices for data processing and system integration.",
+      "Integrated AWS Lambda and API Gateway for serverless authentication and secure workflows.",
+      "Performed debugging, troubleshooting and performance tuning to improve reliability and reduce latency."]]
+  ]},
+  {h:"Projects", b:[["ul",[
+    "Real-time telecom network monitoring and alerting platform (Jun 2024 onward): Spring Boot microservices collecting and correlating network events, Kafka streaming of fault events and performance metrics for near real-time outage and SLA detection, secure REST APIs behind an API Gateway, AWS SNS alerting to NOC teams, a React.js dashboard for network health, and containerised deployment on Docker and Kubernetes through Jenkins.",
+    "Enterprise transaction processing system (Aug 2021 – Jul 2024): Java and Spring Boot microservices for high-volume transactions, Kafka for asynchronous communication, PostgreSQL on AWS RDS, indexing and query optimisation, Docker containerisation and CI/CD."
+  ]]]},
+  {h:"Education and certification", b:[["p","B.E. — Sri Krishna College of Engineering and Technology, Coimbatore, 2020. AWS Solutions Architect Associate (Udemy, Nov 2024)."]]}
+]},
+
+52: {file:"Praveen_Kumar.pdf", title:"Senior Software Engineer | Full Stack Developer",
+  contact:"+91 9894733015 · praveenkumarspk777@gmail.com",
+  sections:[
+  {h:"Summary", b:[["p","Full stack developer with seven years designing and delivering enterprise applications in Java, Spring Boot, microservices and React.js. Builds secure frontend dashboards, backend microservices and REST APIs, with CI/CD through Jenkins and Docker and Agile delivery. Mentors teams and works on performance optimisation."]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Backend","Java, Spring Boot, microservices, RabbitMQ, REST APIs"],
+    ["Frontend","React.js with hooks and Redux, HTML, CSS"],
+    ["Databases","SQL, PL/SQL, MongoDB, SOLR, Redis"],
+    ["AI tools","Cursor, Codex, OpenAI, Claude"],
+    ["DevOps and cloud","Git, Bitbucket, Jenkins, Docker, AWS basics, ELK"],
+    ["Testing and process","JUnit, Mockito, Postman, Agile/Scrum, Kanban"]
+  ]]]},
+  {h:"Work experience", b:[
+    ["job","Senior Software Engineer","Responsive (RFPIO)","Feb 2026 – present",[
+      "Developed and enhanced Spring Boot microservices for an RFP web application, using Cursor and Codex to accelerate feature delivery.",
+      "Owned end-to-end development and stabilisation of the guided module, improving processing time by 40% and strengthening performance, security and stability.",
+      "Improved React.js stability by optimising state management, component behaviour and data flow across complex UI workflows.",
+      "Engaged in requirement discussion, business analysis and sprint planning under Agile and Kanban, reducing rework by 20%.",
+      "Mentored junior developers, handled Jenkins and Docker deployment, and provided on-call production support."]],
+    ["job","Senior Software Analyst","Accenture","Dec 2022 – Jan 2026",[
+      "Developed Spring Boot microservices and delivered a banking web application ahead of timeline, using Copilot for faster development.",
+      "Optimised Java batch processes and SQL/PL-SQL, improving data handling and performance by 30%.",
+      "Built React.js dashboards with REST integration, cutting incident response time by 35%."]],
+    ["job","Software Engineer, and earlier Programmer Analyst Trainee","Cognizant","Aug 2019 – Nov 2022",[
+      "Developed Java and Spring Boot applications for a major banking client, delivering 15% ahead of estimates.",
+      "Designed Java modules handling JSON responses for scheduling and table modifications.",
+      "Implemented unit and integration tests with JUnit and Mockito, reducing production defects by 20%."]]
+  ]},
+  {h:"Certifications, awards and education", b:[["p","React.js Essential Training and Hooks; Spring Boot certification; generative AI training. The Extra Mile Award 2023, Best People Team Award 2024, Engineering Excellence Award 2025. B.E. Electronics and Communication — Sri Ramakrishna Engineering College, Coimbatore, 2015–2019."]]}
+]},
+
+53: {file:"Ajith_Kumar.pdf", title:"Java Full Stack Developer | Spring Boot · React · Multi-cloud",
+  contact:"Namakkal, Tamil Nadu · 8344385592 · ajithkishore06@gmail.com",
+  sections:[
+  {h:"Professional summary", b:[["p","Java full stack developer with four-plus years building enterprise applications in Java, Spring Boot, JPA and Hibernate, REST APIs, microservices and React.js. Delivered cloud optimisation and advisory features on the ComPaaS platform for Kyndryl and IBM, working across MySQL, PostgreSQL and MongoDB, with cloud application development on GCP, AWS and Azure."]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Backend","Java 8+, J2EE, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs, microservices"],
+    ["Frontend","React.js, TypeScript, JavaScript, HTML5, CSS3, Material UI, micro frontend with Webpack Module Federation, JSF, PrimeFaces"],
+    ["Databases","MySQL, PostgreSQL, MongoDB, SQL including joins, subqueries and stored procedures"],
+    ["Cloud and servers","Google Cloud Platform (Compute Engine, Cloud Storage, IAM, Cloud Logging), AWS EC2, Azure, Apache Tomcat"],
+    ["Tools","Git, SVN, IntelliJ, JUnit, Postman, SonarQube, Maven, Jenkins"],
+    ["AI tools","Prompt engineering and AI-assisted development with Claude, GitHub Copilot and ChatGPT"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Java Full Stack Developer","Corent Technology Pvt. Ltd., Chennai","Sep 2021 – Apr 2026",[
+      "Designed and developed REST APIs and microservices in Java and Spring Boot for frontend and backend integration.",
+      "Built reusable React.js components and responsive interfaces with Material UI, including validation, error handling and state management.",
+      "Designed database solutions in MySQL and MongoDB and optimised SQL queries to improve response time.",
+      "Deployed and supported Spring Boot applications on Apache Tomcat, GCP Compute Engine and AWS EC2 across development, test and production.",
+      "Resolved defects, API integration issues and production problems through log and root-cause analysis."]]
+  ]},
+  {h:"Projects", b:[["ul",[
+    "ComPaaS, cloud optimisation and advisory platform for Kyndryl and IBM (Sep 2021 – Apr 2026): built advisory and optimisation features identifying cost-saving and resource-optimisation opportunities, and implemented multi-cloud provider synchronisation to detect unused and underutilised resources across providers.",
+    "SurPaaSAI (two months): React dashboards for cloud monitoring and cost optimisation with real-time data visualisation."
+  ]]]},
+  {h:"Education and certification", b:[["p","B.E. Electronics and Communication Engineering — Paavai Engineering College, Anna University, Namakkal, 2016–2020. Java Full Stack Developer certification, Accord Info Matrix, Chennai, June 2021."]]}
+]},
+
+54: {file:"Arul_Prabhakaran.pdf", title:"Senior Full Stack Developer | Java · Spring Boot · React · Agentic AI",
+  contact:"Coimbatore, Tamil Nadu · +91 7339219884 · arulFullStack@gmail.com",
+  sections:[
+  {h:"Professional summary", b:[["p","Senior full stack developer with seven-plus years building enterprise web applications in Java, Spring Boot, React, TypeScript and SQL, across requirements analysis, database design, backend development, frontend workflows and production support. Also contributes to the design and ongoing development of GenAI and agentic AI solutions, including a configuration-driven test automation framework on LangChain.js, Playwright and Electron, and an LLM-powered scripting assistant with an automated evaluation framework."]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Backend and languages","Java 8/11/17+, Spring Boot, REST APIs, JPA/Hibernate, microservices, EJB"],
+    ["Frontend and desktop","React.js, TypeScript, JavaScript ES6+, Electron, HTML5, CSS3, reusable component architecture"],
+    ["AI and agentic automation","Agentic AI, LangChain.js, multi-agent workflows, LLM APIs, prompt engineering, API grounding"],
+    ["Databases and tools","SQL Server, PostgreSQL, Git, Maven, JSON and Jackson"],
+    ["Testing and QA","Playwright, UI automation and locator strategies, JUnit, Mockito, Jest, LLM evaluation frameworks"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Software Engineer II","Esko Graphics Pvt Limited","Jan 2025 – Sep 2026",[
+      "Owned end-to-end delivery of enterprise application features across requirements analysis, database design, Java backend microservices and React/TypeScript UI workflows.",
+      "Contributed to the design and ongoing development of GenAI and agentic AI solutions for the WebCenter platform, covering configuration validation, test-scenario generation and application scripting.",
+      "Engineered enhancements for enterprise dashboards, dynamic forms and configuration workflows while maintaining backward compatibility.",
+      "Worked with product managers and QA on code review, automated regression testing and defect resolution."]],
+    ["job","Senior Developer","Rytways Software Technologies Pvt Limited","Jun 2019 – Dec 2024",[
+      "Managed the development lifecycle end to end, from client requirements and solution design through delivery and production support.",
+      "Designed and implemented enterprise web applications in Java, Spring Boot, React, REST APIs and SQL Server.",
+      "Built modular, reusable React components standardising design patterns across applications.",
+      "Designed database schemas, SQL procedures and reporting services, and mentored junior developers."]]
+  ]},
+  {h:"Featured AI and engineering projects", b:[["ul",[
+    "Agentic AI configuration validation and test automation framework, in development: co-developed on LangChain.js to generate validation scenarios from application configuration inputs, with human-in-the-loop review and approval before execution; skill generation maps test strategies to UI locators by extracting frontend framework metadata and generating XPaths and element IDs; Playwright and Electron drive automated execution with screenshot capture and execution logs.",
+    "GenAI-powered application scripting assistant: an LLM assistant generating context-aware JavaScript from user prompts, product documentation and supported application APIs, with API specifications structured as grounded context to reduce unsupported API generation; a Java evaluation framework runs prompt test suites, captures responses and scores them on syntax, type correctness and error handling."
+  ]]]},
+  {h:"Education", b:[["p","M.Tech in Scientific Computing — Birla Institute of Technology, Mesra, 2015."]]}
+]},
+
+55: {file:"Ayyanar_M.pdf", title:"Engineering Lead | Angular · Java · Spring Boot · TypeScript",
+  contact:"ayyanar.murugesan6499@gmail.com · +91 9524348656 · Madurai 625532",
+  sections:[
+  {h:"Professional summary", b:[["ul",[
+    "Seven years ten months in frontend development, specialising in Angular v14 to v22, building scalable applications from scratch with reusable architecture.",
+    "Applied frontend architecture and scalable design patterns to reduce initial load time and optimise bundle size.",
+    "Hands-on building and integrating RESTful services with Spring Boot.",
+    "Led a team of eight frontend engineers, driving delivery quality and engineering practice.",
+    "Experience in AI integration with real-time streaming responses and prompt optimisation, and in AI-driven prompt strategies for code review and generation.",
+    "Owned end-to-end full stack delivery for DataCore including the Angular frontend, Node.js backend services and CI/CD."
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Engineering Lead","Profit.Co Strategy Execution Software, Madurai","Jan 2021 – Sep 2026",[
+      "Guided a team of eight frontend engineers, achieving a reported 95%+ sprint completion rate.",
+      "Provided feedback and mentorship, performed code reviews and enforced coding standards.",
+      "Collaborated with product, UX and customer success to gather requirements and deliver commitments on time.",
+      "Designed scalable reusable Angular components and established CI/CD pipelines.",
+      "Reduced build generation time from 40 minutes to 16, about 60%, and ran organisation-wide frontend best-practice sessions.",
+      "Spearheaded the Angular upgrade from v14 to v22, and migrated the UI framework from Bootstrap to Tailwind CSS.",
+      "Designed and developed REST APIs in Spring Boot and worked on backend services for data processing and API optimisation.",
+      "Supported AI integration with streaming responses, reusable AI components and prompt strategy optimisation.",
+      "Improved audio and video recording using AWS S3 multipart upload, and engineered a dynamic PPT generation module with pptGenJS."]],
+    ["job","Software Engineer","Sign.Co E-Signature platform, Madurai","Jan 2019 – Dec 2020",[
+      "Executed Angular upgrades from v7 to v14, and introduced a multi-project architecture improving modularity.",
+      "Developed a custom email builder for dynamic templates, and a Node.js DOC/DOCX to PDF conversion system.",
+      "Enhanced drag-and-drop functionality with Angular Material for date, signature and checkbox elements."]]
+  ]},
+  {h:"Technical skills and education", b:[["kv",[
+    ["Frontend","Angular v7–v22, React, TypeScript, JavaScript, HTML5, Ionic"],
+    ["State and styling","NgRx, RxJS, Redux; Tailwind CSS, Bootstrap, Angular Material"],
+    ["Backend","Core Java, Spring Boot, REST APIs, Maven, Node.js, JSP"],
+    ["Databases and deployment","Elasticsearch, MySQL, MongoDB (basic); Apache Tomcat, Git, Bitbucket, CI/CD"],
+    ["AI tools","Claude, ChatGPT, GitHub Copilot, Cursor, Devin"],
+    ["Education","Bachelor’s degree in Information Technology — Madurai Kamaraj University, 2015–2018"]
+  ]]]}
+]},
+
+56: {file:"Sakthivelan_E.pdf", title:"Java Backend and Full-Stack Developer | Spring Boot · Microservices",
+  contact:"sakthivelanmallika@gmail.com · +91 99448 46303 · Chennai",
+  sections:[
+  {h:"Professional summary", b:[["p","Senior IT professional with eleven-plus years in Java, Spring Boot, microservices, full-stack development, business analysis and product delivery. Covers requirements analysis, solution design, development, code review, testing, deployment and production support, working in Agile and coordinating onsite and offshore teams. Hands-on with Java 8 and 17, Spring Boot, Hibernate, REST and SOAP, Kafka, SQL, React, CI/CD, Jenkins, Kubernetes and OpenShift."]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Programming","Java 8, Java 21, JavaScript, SQL"],
+    ["Backend","Spring 5.x, Spring Boot, J2EE, Servlets, JSP, JDBC, Hibernate, REST, SOAP"],
+    ["Architecture and messaging","Microservices, SOA, Kafka, Zookeeper, JMS, Artemis, GraphQL"],
+    ["Frontend","HTML5, JavaScript, Angular 15, Dojo, jQuery, Bootstrap, Thymeleaf"],
+    ["Databases","Oracle 11g, MySQL 5.7, MS SQL Server"],
+    ["DevOps","Git, Bitbucket, SVN, Jenkins, TeamCity, Kubernetes, OpenShift, Maven, Liquibase"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Tech Lead","Kuwy, Chennai","May 2026 – present",[
+      "Manages product development for a lending-as-a-service platform serving lenders through banks.",
+      "Leads and coordinates the development team across product delivery, contributing in Java, Spring Boot, microservices and React."]],
+    ["job","Lead Analyst","CGI, Chennai","Mar 2021 – May 2026",[
+      "Advantage ERP (Jul 2025 – May 2026): a US government ERP covering administration, finance, VSS, PB and HRM. Led a development team of two, developed application logic in Java 17, implemented Elasticsearch functionality over data imported through Zipkin, and built pages in Versata Logic Studio.",
+      "Fiserv POS TMC onboarding (May 2024 – Jul 2025): merchant and terminal management, terminal parameter management and batch processing, built in Java 17, Spring Boot and microservices, with Spring Batch, Artemis message queues and Jenkins deployment.",
+      "Orinoco DB migration and middleware (Mar 2021 – May 2024): migrated Tibco BW projects to SOAP-over-JMS applications, designed microservices for business logic, consumed and produced SOAP services with generated WSDLs, and supported TeamCity builds and OpenShift deployment against Oracle and GEMS queues."]],
+    ["job","Software Engineer — Autoforms (AT&T)","iLink Systems, Chennai","Jun 2019 – Feb 2021",[
+      "Designed microservices in Spring Boot and Java, and developed DAO and CRUD methods with Hibernate.",
+      "Developed Spring MVC controllers to RESTful standards and tested APIs with Postman, JUnit and Mockito.",
+      "Supported Git, Jenkins CI, Kubernetes deployment and CI/CD pipelines, and assisted with migration analysis and production support."]],
+    ["job","Software Engineer — MES and KMAPI (Boeing)","Tata Consultancy Services, Chennai","Feb 2011 – Aug 2015",[
+      "Migrated a manufacturing execution system from a legacy Scriptlink application to a Java and Dojo web application.",
+      "Developed components in Spring MVC, JSP, Java and Dojo, with JSON data exchange and SOAP/XML/JAXB integrations.",
+      "Contributed to requirements gathering for the tools management module of a workflow management application."]]
+  ]},
+  {h:"Education and certifications", b:[["p","MBA (Operations) — St. Joseph Institute of Management, Trichy, 2016–2018. MA Industrial and Organizational Psychology — IGNOU part time, 2023. B.E. Computer Science — J.J. College of Engineering and Technology, Anna University, 2006–2010. Oracle Certified Professional Java Programmer 7 (2015); Microsoft Azure Fundamentals AZ-900 (2022); Certified Scrum Master (2022)."]]}
+]},
+
+57: {file:"JoeMano_Naveen_Xavier.docx", title:"Engineering Manager | Java and Cloud · Agile Transformation",
+  contact:"Chennai, India · jmnaveenx@gmail.com · +91 9944022363 · linkedin.com/in/jmnaveenx",
+  sections:[
+  {h:"Professional summary", b:[["p","Engineering and technology leader with eighteen-plus years in software engineering, technical leadership, engineering management, Agile transformation, cloud platforms and distributed systems. Works in team leadership, architecture, delivery management and enterprise modernisation, with Java, Spring Boot, microservices, AWS, Azure and system design, and is expanding hands-on capability in Azure data engineering — Data Factory, ADLS Gen2, Databricks, PySpark and lakehouse architecture. Has led globally distributed teams across India, the US and Germany."]]},
+  {h:"Professional experience", b:[
+    ["job","Engineering Manager","BI Worldwide India, Chennai","Dec 2021 – Jun 2025",[
+      "Led and developed a ten-member cross-functional engineering team, including hiring, onboarding, mentoring, performance management and career development.",
+      "Provided technical leadership across Java, Spring Boot, microservices, APIs, cloud platforms and enterprise application architecture.",
+      "Established engineering practices around code quality, design reviews and knowledge sharing.",
+      "Owned end-to-end delivery management, reporting around 95% on-time release delivery through planning, dependency management and risk mitigation.",
+      "Led Agile transformation improving delivery velocity by about 15%, and established delivery governance, engineering KPIs and real-time dashboards.",
+      "Improved reliability and performance, contributing to about a 20% reduction in production incidents, and acted as escalation lead for complex technical and delivery issues."]],
+    ["job","Product and Engineering Delivery Lead","Ford India Pvt Ltd, Chennai","Aug 2014 – Dec 2021",[
+      "Directed distributed engineering teams across India, the US and Germany, coordinating execution, delivery and dependencies.",
+      "Provided technical leadership for enterprise financial platforms on Java, Spring, microservices and distributed architectures.",
+      "Led cloud migration and modernisation on PCF and WebSphere, improving deployment reliability and reducing downtime by about 30%.",
+      "Drove Agile transformation and automation, contributing to about a 25% improvement in delivery efficiency.",
+      "Managed technical dependencies, risks, escalations and cross-team impediments."]],
+    ["job","Senior System Engineer","IBM India Pvt Ltd, Chennai","Jun 2013 – Aug 2014",[
+      "Delivered workflow automation for enterprise insurance platforms, developing and enhancing Java and J2EE applications."]],
+    ["job","Associate — Projects","Cognizant Technology Solutions, Chennai","Jan 2008 – May 2013",[
+      "Developed enterprise workflow automation for insurance platforms in Java and J2EE.",
+      "Reduced manual processing effort by about 30% and improved application turnaround by about 25% through automation and optimisation."]]
+  ]},
+  {h:"Technical skills", b:[["kv",[
+    ["Programming","Java, Java 17/21, J2EE, Spring, Spring Boot, Hibernate, Struts, Python, SQL"],
+    ["Architecture","Microservices, distributed systems, REST APIs, event-driven architecture, system design, enterprise integration"],
+    ["Cloud","Microsoft Azure, AWS, PCF, cloud-native architecture, cloud migration"],
+    ["Azure data engineering (exposure)","Data Factory, ADLS Gen2, Databricks, Spark, PySpark, lakehouse, ETL/ELT, CDC, SCD Type 2"],
+    ["DevOps and data","Jenkins, GitLab CI/CD, Docker, Kubernetes; Oracle, SQL Server, DB2, PostgreSQL; React"]
+  ]]]},
+  {h:"Education", b:[["p","Master of Computer Applications and Bachelor of Science — Manonmaniam Sundaranar University."]]}
+]},
+
+58: {file:"Rameshkumar_P.docx", title:"Engineering Manager | Technical Delivery Leader · Mobile Platforms",
+  contact:"Bengaluru, India · +91 9952267388 · linkedin.com/in/rameshkumar-p-02331754",
+  sections:[
+  {h:"Professional summary", b:[["p","Engineering and delivery leader with fourteen-plus years in software engineering, including four-plus years leading cross-functional teams on enterprise digital transformation platforms. Owns the lifecycle, solution design, system integration, release readiness and production issue resolution for mobile, web and portal products used by global enterprise clients. Mentors technical leads, runs architecture and technical reviews, manages risk and communicates trade-offs to business and executive stakeholders. Building generative AI and machine learning expertise through an IIT Delhi professional certificate programme."]]},
+  {h:"Core skills", b:[["kv",[
+    ["Engineering leadership","Team building, mentoring, technical governance, architecture reviews, code quality, performance management, career development"],
+    ["Delivery and programme","Agile, Scrum, sprint planning, estimation, roadmap execution, backlog prioritisation, risk and dependency management, release management, UAT"],
+    ["Solution architecture","Application architecture, REST APIs, microservices concepts, event-driven workflows, third-party and SAP integration, offline-first design, data synchronisation and reconciliation"],
+    ["Engineering and tools","Android (Java, Kotlin), iOS, hybrid apps, React Native, Angular, Java, Spring Boot, SQLite, RoomDB, MySQL, MongoDB"],
+    ["Cloud and observability (listed)","AWS, Azure, Docker, Kubernetes, CI/CD, Jenkins, GitHub, Dynatrace, Firebase"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Delivery Lead / Senior Lead Engineer","MindSprint (Digital) India Pvt. Ltd. (Olam Group)","Feb 2019 – present",[
+      "Leads delivery of enterprise digital transformation across mobile, web and portal platforms for a global agri-business client.",
+      "Manages cross-functional teams through estimation, sprint planning, backlog prioritisation, delivery tracking, risk, UAT and release readiness.",
+      "Contributes to solution and architecture design for offline data capture, data synchronisation, operational traceability and integration including SAP and third-party systems.",
+      "Drives root-cause analysis and data reconciliation across connected applications, resolving missing, duplicate and incorrectly mapped records.",
+      "Mentors engineers and technical leads, and supports technical governance and design review.",
+      "Recognised with Best Achiever (Q4 2024), Best Contributor (Q1 2025, client award) and Best Team (Q2 2025)."]],
+    ["job","Technical Lead","Sword (Global) India Pvt. Ltd.","Nov 2016 – Jan 2019",[
+      "Led design and development of native mobile solutions, primarily Android in Java and Kotlin.",
+      "Worked with client teams on requirements and technical approach, and guided the team on design and code quality."]],
+    ["job","Senior Developer","CGM Groups, Yangon, Myanmar","Jul 2015 – Sep 2016",[
+      "Planning, design, development and release of native Android applications, implementing Android SDK features in Java."]],
+    ["job","Software Developer","Amuthalakshmi Systems Pvt. Ltd.","Sep 2012 – Jun 2015",[
+      "Developed, tested and debugged native Android applications from functional specifications."]]
+  ]},
+  {h:"Project areas, certifications and education", b:[["p","Supply-chain traceability and operational data capture with offline-first mobile workflows synchronising to enterprise systems; agriculture and forestry field applications using GNSS/GPS and QGIS/QField; enterprise integration connecting mobile, portal and SAP. Professional Certificate Program in Generative AI, Machine Learning and Intelligent Automation — IIT Delhi (in progress); PMP (in progress); Managerial Development Program (completed). B.E. Computer Science and Engineering — Anna University. Global exposure: Myanmar, Thailand, Republic of Congo."]]}
+]},
+
+59: {file:"Mathumitha_P.docx", title:"Senior Software Engineer | Java · Spring Boot · Microservices · React",
+  contact:"Chennai, Tamil Nadu · 8675160716 · mathumathumitha133@gmail.com",
+  sections:[
+  {h:"Professional summary", b:[["ul",[
+    "Seven years of full-stack development in trading platforms and ERP systems, specialising in Java 11, Spring Boot, microservices and scalable web solutions.",
+    "Cloud-oriented application development with AWS, Docker, Kubernetes and microservices architectures across frontend, backend and database.",
+    "Secure REST API development, payment workflows and third-party integration with Amazon, Flipkart, GPay, PhonePe, Paytm and Jupiter.",
+    "Application security through JWT authentication, OTP verification, role-based access control and Spring Security.",
+    "Deployment, release management, integration testing, production support and Agile practice, with mentorship across teams."
+  ]]]},
+  {h:"Employment history", b:[
+    ["job","Full Stack Developer — Digital Gold Silver, and Farm to Home","Zuci Systems","Apr 2021 – present",[
+      "Designed and developed Java 11 and Spring Boot microservices for inventory, pricing, payment and digital gold trading workflows.",
+      "Developed secure REST APIs for gold purchase, sale, payment, redemption and transaction processing.",
+      "Integrated multiple third-party payment and marketplace services for end-to-end transaction processing.",
+      "Implemented JWT security and role-based access control, and OTP verification on the Farm to Home marketplace.",
+      "Integrated logistics partners over REST with scheduled CRON processing for delivery tracking.",
+      "Optimised database interaction through Hibernate, and supported deployment, integration testing and production issue resolution."]],
+    ["job","Full Stack Developer — eSeaPro","Mavel Technologies","Jun 2019 – Apr 2021",[
+      "Designed and developed Java and Spring Boot ERP modules supporting seafood processing from catchment through consumer delivery.",
+      "Built backend services on Spring Boot, Hibernate, REST APIs and microservice design principles, with JavaScript, HTML5 and CSS3 on the front.",
+      "Optimised database queries and backend modules, and led integration testing, release management and environment validation."]]
+  ]},
+  {h:"Skills", b:[["kv",[
+    ["Languages and frameworks","Java 11, Spring Boot, Hibernate, Spring Security, microservices, React.js"],
+    ["Cloud and DevOps","Docker, Kubernetes, CI/CD, release management"],
+    ["Databases","MySQL, PostgreSQL, database design, query optimisation"],
+    ["Integration","Third-party API and payment gateway integration, Apache Kafka"],
+    ["Testing","JUnit 5, SpringBootTest, integration testing, Logback, Log4J"]
+  ]]]},
+  {h:"Certifications and education", b:[["p","Professional Scrum Master I (Scrum.org); Master Microservices with Spring Boot and Spring Cloud; generative AI for software engineers. MCA — Thiagarajar College of Engineering, Madurai, 2016–2019, CGPA 8.9. B.Sc. Computer Science — Ayya Nadar Janaki Ammal College, Sivakasi, 2013–2016, CGPA 8.4."]]}
+]},
+
+60: {file:"Sriram_Dhanasekar.pdf", title:"Java Backend / Full Stack Engineer | Spring Boot · React · LLM",
+  contact:"+91 63741 61059 · sriramdhnskr1998@gmail.com · Chennai, India · github.com/Sriramdhnskr",
+  sections:[
+  {h:"Professional summary", b:[["p","Java backend and full stack engineer with five-plus years across banking, healthcare and business applications. Backend work in Java, Spring Boot, REST APIs, microservices, MongoDB, MySQL, Redis and OpenShift, with React.js and JavaScript on the front, and experience across design, API integration, testing, code review, CI/CD, production support and release. Has built chatbot and conversational backends and is expanding into generative AI and LLM application development — LLM APIs, prompt engineering, tool and function calling, multi-turn conversation, memory and retrieval-augmented generation."]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Languages","Java, Kotlin, SQL, JavaScript"],
+    ["Backend","Spring Boot, Spring Data JPA, Spring Security, REST APIs, microservices"],
+    ["Frontend","React.js, JavaScript, Next.js"],
+    ["AI and GenAI","LLM APIs, OpenAI and Gemini APIs, prompt engineering, function calling, multi-turn conversation, RAG, embeddings, vector search"],
+    ["Databases and platform","MongoDB, MySQL, Redis; AWS, Docker, Kubernetes, OpenShift, Jenkins, Git, SonarQube"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Software Engineer — Emirates NBD digital banking","Nagarro","Sep 2025 – present",[
+      "Designed and developed Spring Boot REST APIs for the digital banking platform, with Next.js and TypeScript frontend applications.",
+      "Built reusable frontend components for customer profile, account summary, transaction history and dashboard.",
+      "Developed an AI banking assistant on an LLM architecture providing contextual assistance for customer queries.",
+      "Designed a retrieval-augmented generation workflow retrieving from approved banking knowledge sources before generating responses, with document ingestion, chunking, embeddings, semantic retrieval and context injection.",
+      "Implemented conversation history and memory in MongoDB and Redis for multi-turn interaction, with prompt engineering, response validation, grounding and guardrails to reduce unsupported responses.",
+      "Applied API reliability practices — validation, exception and timeout handling, logging and downstream failure handling — and investigated production issues through Kibana log analysis."]],
+    ["job","Application Development Analyst","Accenture","May 2021 – Sep 2025",[
+      "KP Mobile App, healthcare (Apr 2024 – Sep 2025): Spring Boot backend services and React.js components, with REST APIs for patient data retrieval, appointment scheduling and report access.",
+      "Niva ChatBot (Aug 2022 – Apr 2024): Spring Boot services for a real-time chatbot platform on Socket.IO, with REST APIs for authentication, conversation management and message persistence. The CV describes the LLM elements here as explored and designed in concept rather than delivered.",
+      "inForm App, business insight (May 2021 – Aug 2022): backend components in Java and Spring Boot with Spring Data JPA, REST APIs and query optimisation."]]
+  ]},
+  {h:"Education", b:[["p","B.E. Electrical and Electronics Engineering — R.M.D Engineering College, Chennai, 2016–2020, CGPA 8.31."]]}
+]},
+
+61: {file:"Omprakash_A.pdf", title:"Java Full Stack Developer | Spring Boot · React · Angular",
+  contact:"Chennai, Tamil Nadu · +91 8608777886 · a.omprakash0107@gmail.com",
+  sections:[
+  {h:"Professional summary", b:[["p","Java full stack developer with 4.11 years building enterprise web applications across banking, government electronic benefit transfer, airline and e-commerce. Works in Java, Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, REST APIs, microservices, React.js, Angular, JWT and OAuth2, developing secure APIs, resolving production issues and delivering features from requirement analysis through deployment."]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Languages and frontend","Java 8/11/17, JavaScript, React.js, Angular, HTML5, CSS3, Bootstrap"],
+    ["Backend","Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, REST APIs, microservices, JWT, OAuth2"],
+    ["Databases","MySQL, PostgreSQL, Oracle, MongoDB, Tandem"],
+    ["Cloud and DevOps","AWS, Azure, Docker, Kubernetes, Jenkins, Azure DevOps"],
+    ["Tools","Git, Bitbucket, Maven, JIRA, Postman"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Software Engineer — banking (client: Cognizant)","TeamLease Services Ltd.","Apr 2026 – Jul 2026",[
+      "Designed and developed secure REST APIs for banking applications, with JWT authentication and authorisation.",
+      "Built POST APIs with expiry timestamp validation, and integrated the Spring Boot backend with a React frontend.",
+      "Performed code review, bug fixing and production support."]],
+    ["job","Java Full Stack Developer — electronic benefit transfer (client: FIS Global)","E-Solutions IT Services Pvt. Ltd.","Apr 2025 – Dec 2025",[
+      "Developed a customer search module in Angular with dynamic search, filtering, sorting and pagination over secure Spring Boot REST APIs.",
+      "Developed secure GET, POST and DELETE REST APIs, and worked on Spring Boot microservices using Eureka, API Gateway and Config Server.",
+      "Implemented OAuth2 authentication, and persistence through Spring Data JPA and Hibernate against MySQL, Oracle and Tandem.",
+      "Used Maven, Jenkins, Azure DevOps and Bitbucket for build automation and CI/CD, and resolved production issues."]],
+    ["job","Software Engineer — Southwest Airlines and Volaris Airlines","Machine Vogue IT Consulting","Dec 2020 – Dec 2024",[
+      "Developed airline reservation modules in Java, Spring Boot and Angular 18, with advanced flight search, filtering and fare calculation.",
+      "Implemented Spring Security with JWT, and supported Azure and AWS deployment.",
+      "For Volaris, developed booking, trip planning, hotel booking and car rental modules in React, with third-party travel service integration."]]
+  ]},
+  {h:"Education and availability", b:[["p","B.Sc. — Shivaji University, 2020. The CV records current location Chennai, preferred locations Bangalore, Chennai and Coimbatore, immediate availability, and openness to relocation and to remote or hybrid work."]]}
 ]}
 };

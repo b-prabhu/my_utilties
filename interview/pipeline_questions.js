@@ -76,7 +76,15 @@ var QSTREAM = {
      senior level rather than the delivery one \u2014 the management half is tested
      in its own round, not from this bank. */
   47:{s:"java", l:"senior"}, 48:{s:"java", l:"senior"},
-  49:{s:"java", l:"senior"}, 50:{s:"node", l:"senior"}
+  49:{s:"java", l:"senior"}, 50:{s:"node", l:"senior"},
+  /* Added 30 Nov 2026. Ayyanar (55) is streamed on Angular and Node rather
+     than Java: the Spring Boot on his CV is secondary to seven years of
+     frontend. Rameshkumar (58) is a mobile lead with no evidenced server-side
+     work, so he draws the generic set until the mapping is settled (a175). */
+  51:{s:"java", l:"mid"},    52:{s:"java", l:"senior"}, 53:{s:"java", l:"mid"},
+  54:{s:"java", l:"senior"}, 55:{s:"node", l:"senior"}, 56:{s:"java", l:"senior"},
+  57:{s:"java", l:"senior"}, 59:{s:"java", l:"senior"}, 60:{s:"java", l:"mid"},
+  61:{s:"java", l:"mid"}
 };
 
 var QBANK = [
