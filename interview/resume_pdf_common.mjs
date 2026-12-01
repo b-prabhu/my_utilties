@@ -121,8 +121,24 @@ export const CSS = `
   }
 `;
 
+/* The container's Chromium revision moves between sessions, so find it rather
+   than pinning a path that goes stale. /opt/pw-browsers/chromium is the stable
+   alias where one exists; otherwise take the newest chromium-* directory. */
+function chromePath() {
+  const root = '/opt/pw-browsers';
+  const alias = root + '/chromium/chrome-linux/chrome';
+  if (fs.existsSync(alias)) return alias;
+  const dirs = fs.readdirSync(root).filter(d => /^chromium-\d+$/.test(d))
+    .sort((x, y) => Number(y.slice(9)) - Number(x.slice(9)));
+  for (const d of dirs) {
+    const p = root + '/' + d + '/chrome-linux/chrome';
+    if (fs.existsSync(p)) return p;
+  }
+  return undefined;   // let playwright fall back to its own lookup
+}
+
 export async function renderPdf(doc, outPath, footerLeft) {
-  const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const browser = await chromium.launch({ executablePath: chromePath() });
   const page = await browser.newPage();
   await page.setContent(doc, { waitUntil: 'load' });
   await page.pdf({

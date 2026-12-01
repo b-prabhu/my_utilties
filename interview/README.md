@@ -93,11 +93,12 @@ Print-ready PDFs for a candidate going to a later round, built from the portal's
 data files so they cannot drift from the pipeline:
 
 ```
+node build_resume.mjs 48             # any candidate's CV on its own, by SL number
 node build_prince_kumar_brief.mjs    # CEO brief: facts, profile summary, career, then the CV
-node build_prince_kumar_resume.mjs   # the CV on its own
 ```
 
-Both need `playwright` and render through the container's preinstalled Chromium.
+All three need `playwright` and render through the container's preinstalled Chromium,
+whose revision directory is looked up at run time rather than pinned.
 `resume_pdf_common.mjs` holds the shared loader, the section renderer and the page
 styling. The brief's prose is written about Prince specifically — it is one
 candidate's generator, not a template. Neither document carries compensation or
