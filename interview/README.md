@@ -9,7 +9,7 @@ Two deliverables that share one source of truth.
 | File | What it is |
 |---|---|
 | `pipeline_page.html` | The page: candidate list, filters, drawer, Round 1 sheet, export |
-| `pipeline_resumes.js` | All 61 resumes, transcribed into structured sections |
+| `pipeline_resumes.js` | All 72 resumes, transcribed into structured sections |
 | `pipeline_questions.js` | 90 Round 1 questions with expected answers, plus the per-candidate stream map |
 | `pipeline_fonts.js` | Poppins 400 and 500, subset to the glyphs the resumes use, base64 for jsPDF |
 | `pipeline_bundle.js` | Builds the candidate pack: the workbook and the typeset resume PDFs |
@@ -34,7 +34,7 @@ map in `pipeline_page.html` carries the exceptions; everyone else is recorded as
 the day their batch arrived.
 
 Three ways to use it: the **Added on** facet in Refine, the **Added today** chip — which
-tracks the newest date in the data and relabels itself to `Added 30-Nov-2026` once the day
+tracks the newest date in the data and relabels itself to `Added 8-Dec-2026` once the day
 passes — and **Most recently added** in the sort menu. The column is `Added On` in the
 export picker and column X of the workbook.
 
@@ -110,18 +110,18 @@ their own view.
 - CTC, ECTC and Offered CTC are **INR lakhs per annum**; dates are `DD-MMM-YY`.
 - `Days to LWD` is negative once the last working day has passed, measured against the
   as-on date in `Summary!B4` — the single input cell.
-- Commercials are captured for all 61. Where a candidate gives a **notice period but no
+- Commercials are captured for all 72. Where a candidate gives a **notice period but no
   exit date**, availability reads "Notice period only" and shows the notice rather than
   pretending a date is known.
 
 ## Where the pipeline stands
 
-61 candidates, all from IKrux Engineering — 6 submitted 5-Sep-2026, 17 on 21-Sep-2026, 2 on
+72 candidates, all from IKrux Engineering — 6 submitted 5-Sep-2026, 17 on 21-Sep-2026, 2 on
 8-Oct-2026, 5 on 22-Oct-2026, 3 on 23-Oct-2026, 4 on 30-Oct-2026, 9 on 17-Nov-2026, 4 on
-23-Nov-2026, 2 on 27-Nov-2026, 6 on 28-Nov-2026 and 3 on 30-Nov-2026. Seven roles: Technical
-Consultant, Technology Lead, Senior Software Engineer, Technical Project Manager, Process
-Manager, Application Support and Engineering Manager. All 61 have a CV on file and a verdict
-against it. 183 open actions.
+23-Nov-2026, 2 on 27-Nov-2026, 6 on 28-Nov-2026, 3 on 30-Nov-2026 and 11 on 8-Dec-2026.
+Seven roles: Technical Consultant, Technology Lead, Senior Software Engineer, Technical
+Project Manager, Process Manager, Application Support and Engineering Manager. All 72 have a
+CV on file and a verdict against it. 214 open actions.
 
 The 23-Oct row was headed `Technology Consultant`; confirmed as the same opening as Technical
 Consultant and merged into it. The band gap is still open (a109): SL 1–8 are 14–15 years at
@@ -198,3 +198,28 @@ Headline findings:
 - **Seven of the eleven candidates in the 27–30 Nov batches have a CV location that differs
   from the row** — Chennai, Namakkal, Bengaluru or Madurai against a recorded Coimbatore.
   That is now the single most repeated error in IKrux submissions (a183).
+- **The third Engineering Manager slate (62–64) finally brings Azure, and brings problems
+  with it.** **Lakshmi (64)** is the first EM candidate with the certified Java-plus-Azure
+  combination the JD names — Azure Developer Associate and DevOps Solutions Designer, with
+  hands-on ADF and release pipelines — which is the question a160 has been holding open. But
+  she has been out of work since March, has two earlier eleven-month gaps, has never held the
+  title, and her Optimum and Capgemini responsibility text is word-for-word identical.
+  **Karthick (62)** has the strongest engineering of any EM candidate — 2M payment
+  transactions a day, a team of eight plus four QA — on the most modest ask in the pipeline
+  (+7%), but has been a manager for six months, has 8.5 years against a twelve-year bar, four
+  employers since 2022 and no Azure. **Manivannan (63)** has seventeen years at TCS and real
+  architecture seniority, but misses three of the four stack items (no Azure, no React, no
+  Node), asks a 94% hike, and may be in Malaysia.
+- **Gayathri (68)** and **Subramanian (69)** are the matches in the 8-Dec batch. Hers is the
+  cleanest record in it — one employer, no gaps, two promotions, four engineers mentored —
+  against a 143% ask. His is the closest on stack: Java 21, Spring Boot, Kafka, React and
+  Azure, as a Technical Lead — but roughly eight years sit between his 2009 degree and his
+  first role, unexplained.
+- **Three in that batch need settling before anything else.** **Narayanan (66)**'s row says he
+  left Zoho on 2 January 2026 while his CV says he is still there (a184). **Satheesh (70)** has
+  a different mobile number *and* a different email on his CV than on the row, and is a
+  frontend Angular engineer on a Java brief (a185, a186). **Franklin (67)** has twenty months
+  between September 2023 and May 2025 with no explanation at all (a187).
+- **The location field has now been wrong in four consecutive batches.** Five of the eleven
+  on 8-Dec differ from the row — Bengaluru, Chennai and Vellore against recorded Chennai,
+  Coimbatore and Salem. a212 escalates it beyond the account manager.
