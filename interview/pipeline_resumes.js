@@ -1912,7 +1912,14 @@ var RESUMES = {
 /* Dhanaraj's CV also carries a passport number, date of birth, marital status
    and father's name. None of that is reproduced here: the pack exports these
    transcriptions as PDFs, and an identity document number has no place in a
-   file that circulates to interviewers. See action a144. */
+   file that circulates to interviewers. See action a144.
+
+   The same rule removes a date of birth from Losini (73) and, from Seshu (76),
+   a line reading "Physical Status: Orthopedically Challenged (No Assistance
+   Required)". He disclosed it himself, which is his right; reproducing it in a
+   document that goes to an interview panel is not the same act, and it can
+   only bias a reading of the professional record. If he reaches offer stage,
+   workplace adjustments are a conversation for HR with him directly. */
 40: {file:"Dhanaraj_R.pdf", title:"Senior Technical Lead | Java · Spring Boot · Microservices · PKI",
   contact:"Coimbatore, Tamil Nadu · +91 9003703766 · dhana.raj32@gmail.com · linkedin.com/in/dhanaraj-ragunathan-22546862",
   sections:[
@@ -2871,5 +2878,340 @@ var RESUMES = {
     "AI and automation: designed a multi-agent agentic AI system in Python using Google ADK powering a customer-facing chatbot; built a generative AI resume-validation solution on an agent-based architecture applying RAG and data-chunking; developed end-to-end automation workflows in n8n."
   ]]]},
   {h:"Education and certification", b:[["p","B.E. Electrical and Electronics Engineering — Kingston Engineering College, Vellore, Aug 2016 – Jul 2020. Oracle Certified Associate, Java SE 8 Programmer."]]}
+]},
+
+73: {file:"Losini_Kruthika_Harini.pdf", title:"Senior Software Engineer | Full Stack \u00b7 Cloud-Native \u00b7 Microservices",
+  contact:"+91 8637465320 \u00b7 losini4298@gmail.com \u00b7 Chennai, India",
+  sections:[
+  {h:"Profile summary", b:[["ul",[
+    "Software engineering professional delivering scalable, secure solutions across healthcare, enterprise products, cloud-native platforms and digital transformation.",
+    "Java 21, Spring Boot, Angular, React, Next.js, TypeScript, REST APIs, Oracle SQL, MongoDB, Cassandra and Redis, building full-stack applications with an emphasis on maintainability, reusability and performance.",
+    "Designing and implementing microservices architectures, API integrations, event-driven systems and distributed applications using Kafka, KrakenD Gateway and Centrifugo.",
+    "Kubernetes, containerisation, Terraform, Ansible, CI/CD enablement and DevOps automation supporting cloud-native deployment and infrastructure provisioning.",
+    "Observability and reliability engineering through OpenTelemetry, Jaeger, Prometheus, Grafana, Dynatrace, HPA, KEDA and service mesh technologies.",
+    "Delivered enterprise workforce management, assessment and learning, and healthcare retail platforms, working with global stakeholders, coordinating offshore delivery and mentoring teams in regulated environments.",
+    "Built a Flask web application allowing users to upload Excel files, clean and preprocess the data and generate a regression-based predictive model in Python with pandas, NumPy and scikit-learn."
+  ]]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Languages and frameworks","Java, Spring Boot, Microservices, Angular, React.js, Next.js, TypeScript"],
+    ["Data","Oracle SQL, MongoDB, Cassandra, Redis"],
+    ["Platform","Kafka, KrakenD, Kubernetes, Terraform"],
+    ["Certifications","Google Cloud Certified Associate Cloud Engineer; Google AI Professional Certificate; Vskills Certified Angular 6 Developer; NPTEL courses in Modern Application Development and in Programming, Data Structures and Algorithms Using Python"]
+  ]]]},
+  {h:"Work experience", b:[
+    ["job","Senior Software Engineer","Relevantz Technology Services","Mar 2025 \u2013 May 2026",[
+      "Advanced the development of enterprise time-entry and digital assessment platforms supporting workforce management, approvals, configurations, evaluations and learning operations.",
+      "Built full-stack capabilities in Angular, React, Next.js, Java 21, Spring Boot, MongoDB, Cassandra, Redis and REST APIs.",
+      "Built back-end services for employee and project management, time tracking, approval workflow, audit compliance, reporting and analytics.",
+      "Enabled platform integrations through KrakenD, Kafka, Redis and Centrifugo for API routing, event-driven processing, caching and real-time interaction.",
+      "Strengthened user experience and analytics through PWA patterns, ECharts visualisations, React and Next.js interfaces and reusable component libraries.",
+      "Applied cloud-native and microservices principles covering service discovery, gateway management, resiliency and Istio-based secure communication.",
+      "Compiled Kubernetes and automation knowledge assets covering observability, container orchestration, infrastructure automation, validation procedures and operational troubleshooting."]],
+    ["job","Systems Engineer, from Graduate Trainee","Tata Consultancy Services","Jul 2018 \u2013 Oct 2024",[
+      "Full-stack development for a US healthcare retail platform supporting prescription processing, refills, orders, shipping and drug safety workflow.",
+      "Built Angular UI modules for patient, refill, order and shipment journeys in TypeScript, HTML, CSS and Bootstrap.",
+      "Built Oracle SQL-backed data flows, validations and transaction processing across application layers.",
+      "Developed Java and Spring Boot REST APIs and back-end services.",
+      "Used Core Java, ExecutorService and CompletableFuture to improve concurrent processing and responsiveness.",
+      "Streamlined CI/CD pipelines, automated testing, release deployment and production support using GitLab and Jenkins.",
+      "Spent two years on site in Toronto aligning requirements, sprint execution and offshore delivery with stakeholders.",
+      "Guided offshore teams through code review, technical mentoring, sprint planning and defect resolution."]]
+  ]},
+  {h:"Projects", b:[["ul",[
+    "Time Entry Product, Relevantz, 6 months: an enterprise time management platform covering employee onboarding, project allocation, time capture, approvals, workforce mapping, templates and audit compliance, built on Kafka event streaming, KrakenD routing, Redis-backed workflow and Spring Boot microservices with Angular and React/Next.js frontends.",
+    "Assessment and Learning Platform, Relevantz, 6 months: a scalable assessment and learning platform supporting evaluation, training and learning workflow, with real-time collaboration, PWA capabilities and secure access controls.",
+    "Kubernetes Automation and Operations Documentation, Relevantz, 2 months: operational runbooks for Kubernetes deployment, administration and automation using kubeadm, containerd, Terraform and Ansible, documenting observability, service mesh, autoscaling, monitoring and troubleshooting with Istio, OpenTelemetry, Jaeger, Tempo, HPA and KEDA.",
+    "Healthcare Retail Platform, TCS, 69 months: prescriptions, refills, order processing, shipping and adverse event tracking in a regulated environment, with Oracle SQL data services, analytics dashboards and APIs, plus release and production support."
+  ]]]},
+  {h:"Education", b:[["p","B.Sc. Computer Science and Technology \u2014 VVV College for Women, 2018. Languages: English and Tamil."]]}
+]},
+
+74: {file:"Karthikeyan_D.pdf", title:"Senior Java Full Stack Developer | Spring Boot \u00b7 Microservices \u00b7 Multi-cloud",
+  contact:"Coimbatore, Tamil Nadu, India (open to relocate) \u00b7 +91 7305695962 \u00b7 karthikeyandharmaraj397@gmail.com",
+  sections:[
+  {h:"Professional summary", b:[["p","Senior Java full stack developer with eight years designing, developing, deploying and supporting enterprise applications across banking, telecom and recruitment. Java/J2EE, Spring Boot, microservices, REST APIs, Angular and React, with cloud platforms, CI/CD, containerisation and DevOps practice. Reports a 45% improvement in MTTR, a 70% reduction in manual incident tracking, 50% lower processing latency and 40% faster report generation. Works in Agile and Scrum with code review and release management, directly with US-based clients on requirements and architecture."]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Languages","Java, JSP, Servlet, JDBC, JavaScript ES6+, TypeScript, SQL, PL/SQL"],
+    ["Backend","Spring Boot, Spring MVC, Spring REST, Spring Security, Reactive WebClient, Hibernate, JPA, microservices"],
+    ["APIs and security","REST, GraphQL, SOAP, Swagger UI, JWT, OAuth"],
+    ["Frontend","Angular 13/17/22, React, Redux, Context API, React Router, HTML5, CSS3, jQuery, Bootstrap, micro-frontends"],
+    ["Databases and messaging","Oracle, PostgreSQL, MySQL, MongoDB, Cassandra; Kafka, MQ, Flink, Zookeeper"],
+    ["Cloud","AWS (EC2, ECS, ELB, S3, Lambda, API Gateway, Elasticsearch), Azure (App Services, Functions, AKS, Azure SQL, Azure DevOps, Azure Monitor), GCP (Gemini APIs), private cloud"],
+    ["DevOps and testing","Maven, Gradle, Jenkins, TeamCity, Docker, OpenShift, Kubernetes, Git; JUnit, Mockito, Postman, SonarQube, Splunk, JIRA"],
+    ["AI","Google Gemini APIs, AI-assisted development with Claude and GitHub Copilot"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Senior Application Developer, Full Stack Cloud","IBM, Bangalore","Dec 2025 \u2013 present",[
+      "Enterprise corporate banking and payments platform: microservices for corporate customer accounts, payment initiation, fund transfers, transaction processing, settlement and reconciliation, with event-driven communication and centralised ledger management.",
+      "Built responsive corporate banking dashboards in Angular for payment initiation, account management, transaction status monitoring and approval tracking.",
+      "Developed backend services in Java 17 and Spring Boot 3, and designed independent microservices for customer, account, payment, ledger, settlement and reconciliation.",
+      "Implemented payment validation and fund transfer workflows with account verification, balance checks, transaction limits, payment authorisation and maker-checker approvals.",
+      "Integrated Apache Kafka for asynchronous payment processing, and implemented the saga pattern for distributed payment transactions.",
+      "Implemented double-entry bookkeeping for debit and credit ledger entries with transaction management, idempotency and balance consistency.",
+      "Built settlement and reconciliation workflows identifying discrepancies between payment instructions, ledger entries and settlement records.",
+      "Secured APIs with Spring Security, OAuth 2.0, JWT and role-based access control, and monitored service health through Spring Boot Actuator and Splunk."]],
+    ["job","Senior Associate, Full Stack","PwC, Bangalore","Apr 2025 \u2013 Sep 2025",[
+      "Recruitment platform: a job creation portal supporting 2M+ hires globally, using LLMs, Elasticsearch, Kafka and a micro-frontend architecture.",
+      "Built dynamic web applications in React and TypeScript against Spring Boot REST APIs, and converted monolithic applications into Spring Boot microservices.",
+      "Optimised PostgreSQL and MongoDB for query performance and data consistency.",
+      "Set up CI/CD with Jenkins and Docker, deploying on Azure with Kubernetes and cloud functions.",
+      "Integrated Google Gemini LLM APIs for resume parsing, semantic search and candidate recommendation, and built predictive models with TensorFlow and scikit-learn integrated into Spring Boot services."]],
+    ["job","Full Stack Java Developer","TCS, Chennai","Sep 2023 \u2013 Jan 2025",[
+      "Service Assurance Automation telecom platform for Verizon, automating ticket creation, incident correlation and SLA tracking against ServiceNow APIs.",
+      "Reports a 45% MTTR improvement and the elimination of 70% of manual intervention in incident tracking.",
+      "Reduced processing latency by a reported 50% through asynchronous request processing with CompletableFuture.",
+      "Built SLA dashboards and ticket management interfaces in Angular, and Spring Boot microservices integrated with ServiceNow for real-time ticket updates.",
+      "Implemented serverless solutions with AWS Lambda and API Gateway for authentication and scalable request processing."]],
+    ["job","Full Stack Java Developer, earlier Senior Analyst","Citi Group, Chennai","Jun 2020 \u2013 Feb 2023 (Senior Analyst Oct 2018 \u2013 May 2020)",[
+      "Enterprise alternative investments and portfolio management platform supporting investment lifecycle management, valuation tracking and pre-IPO reporting.",
+      "Designed Spring Boot microservices and REST APIs integrating Oracle SQL and GraphQL to manage portfolio data.",
+      "Built event-driven pipelines on Apache Kafka and MQ for high-volume financial records.",
+      "Optimised Oracle SQL queries, views, indexes and stored procedures, cutting critical report generation time by a reported 40%.",
+      "Developed dashboards and reporting interfaces in React with Redux, Context API, React Router and hooks.",
+      "Implemented CI/CD with Docker and GitHub Actions, and integrated AWS CloudWatch monitoring and alerting."]],
+    ["job","Early roles \u2014 intern and trainee","Noval; HGS; Tweetal","Jun 2017 \u2013 Aug 2018",[]]
+  ]},
+  {h:"Education", b:[["p","Master of Computer Applications \u2014 Vellore Institute of Technology, Vellore, Jan 2023 \u2013 present. B.Tech Mechanical Engineering \u2014 Dr. M.G.R. Institute of Technology, Chennai, Jul 2013 \u2013 May 2017."]]}
+]},
+
+75: {file:"Sathish_Kumaravel_V.pdf", title:"Java Consultant | Spring Boot \u00b7 REST \u00b7 Microservices",
+  contact:"Chennai \u00b7 8754686159 \u00b7 sathishvel1008@gmail.com",
+  sections:[
+  {h:"Summary", b:[["p","Java consultant with five-plus years developing and supporting enterprise applications across telecom order management, e-commerce and HR systems. Works in Java, Spring Boot, REST APIs, microservices, SQL, React JS, Apache Kafka, AWS EC2 and S3, and Azure DevOps delivery workflows. Focused on implementing business rules, integrating services, troubleshooting application issues and supporting reliable releases in Agile teams."]]},
+  {h:"Skills", b:[["kv",[
+    ["Languages and frameworks","Java, Java 8, JavaScript, SQL, Spring Boot, Spring MVC, RESTful web services, J2EE, JPA, Hibernate, microservices"],
+    ["Frontend","React JS, HTML5, CSS3, Bootstrap, jQuery, JSON"],
+    ["Cloud and delivery","AWS EC2, Amazon S3; Azure DevOps work items, Git, CI/CD pipelines, Jenkins, Maven"],
+    ["Messaging","Apache Kafka, event-driven architecture, asynchronous processing, REST API integration"],
+    ["Databases","MySQL, Oracle, Microsoft SQL Server"],
+    ["Ways of working","GitLab, GitHub, JIRA, Agile/Scrum, code reviews, debugging, root cause analysis"]
+  ]]]},
+  {h:"Experience", b:[
+    ["job","Java Consultant","Prodapt Solutions Pvt Ltd, Chennai","Aug 2025 \u2013 present",[
+      "Develops and maintains Java and Spring Boot REST APIs supporting telecom order lifecycle management, task workflows and Move/Add/Change requests.",
+      "Implements backend rules for order validation, workflow transitions, pricing calculations including non-recurring charges, and asynchronous rule processing.",
+      "Supports Apache Kafka asynchronous communication and integrates upstream and downstream enterprise systems over REST for order and status synchronisation.",
+      "Investigates SQL and data-access behaviour across Oracle and MSSQL, troubleshoots production issues and implements targeted backend fixes.",
+      "Uses Azure DevOps work items to track tasks and defects, and takes part in Scrum planning and sprint delivery.",
+      "Supports CI/CD pipelines triggered on merge, including testing, deployment coordination and release support."]],
+    ["job","Software Engineer \u2014 HR systems","HCL Technologies, Chennai","Apr 2023 \u2013 Aug 2025",[
+      "Developed enterprise HR application features for employee information, leave, claims, appraisals, training and time management.",
+      "Implemented Java and Spring Boot REST APIs and CRUD operations with JSON request and response handling and backend validation.",
+      "Worked with SQL, JPA and Hibernate data access to support reliable processing of HR records.",
+      "Maintained Maven builds, managed source in Git and GitLab, tracked work in JIRA and took part in testing, defect analysis and application support."]],
+    ["job","Software Engineer \u2014 e-commerce","HCL Technologies, Chennai","May 2021 \u2013 Mar 2023",[
+      "Built responsive React JS interfaces in JavaScript, HTML, CSS and Bootstrap for product browsing and customer workflows.",
+      "Developed Spring Boot REST APIs for product catalogue, cart management and order processing, integrating frontend with backend services.",
+      "Worked with MySQL schemas and queries supporting product and order data.",
+      "Used Amazon EC2 for application hosting and deployment and Amazon S3 for object storage.",
+      "Worked with Jenkins CI/CD pipelines for automated build and deployment."]]
+  ]},
+  {h:"Projects and education", b:[["p","WINOM (Windstream Order Management): telecom order lifecycle management in Java and Spring Boot. E-commerce platform: React JS interfaces and Spring Boot microservices. Human Resource Information System: enterprise HR features and backend API development. B.E. Mechanical Engineering \u2014 Saranathan College of Engineering, Trichy, 2017."]]}
+]},
+
+76: {file:"Seshu_Kammammettu.docx", title:"Java Backend Developer | Spring Boot \u00b7 Microservices \u00b7 React",
+  contact:"Chennai, India \u00b7 +91 9791015699 \u00b7 seshu7k@gmail.com",
+  sections:[
+  {h:"Professional summary", b:[["p","Java backend developer with ten years of IT experience, including eight in Java backend development and three in full-stack work with React and AWS. Builds, enhances and maintains enterprise applications across banking, healthcare and networking using Java, the Spring Framework, Spring Boot, microservices, Oracle, React and AWS, with production support, debugging, code review, application modernisation and release management."]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Programming","Java, SQL, JavaScript"],
+    ["Backend","Spring, Spring Boot, microservices, Kafka"],
+    ["Frontend","React JS"],
+    ["Database","Oracle SQL, PL/SQL"],
+    ["Cloud and build","VMware Cloud, AWS; Maven, Gradle"],
+    ["Testing and tools","JUnit, Mockito; Git, Jira, Splunk, SonarQube"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Software Engineer \u2014 Customer Assist, consumer banking","JPMorgan Chase & Co., Hyderabad","Aug 2021 \u2013 Oct 2026",[
+      "Developed and maintained Java backend applications for consumer banking.",
+      "Worked on customer onboarding and account maintenance workflows.",
+      "Developed and enhanced REST APIs and the React user interface.",
+      "Took part in Spring Boot modernisation activities and AWS cloud deployments.",
+      "Investigated and resolved production issues using Splunk, fixed defects and implemented enhancements.",
+      "Took part in code reviews and production deployments. Java, Spring Boot, microservices, Oracle, React, AWS, Splunk."]],
+    ["job","Application Development Senior Analyst \u2014 KPaths, Kaiser Permanente","Accenture Solutions Pvt. Ltd., Chennai","Feb 2020 \u2013 Aug 2021",[
+      "Developed and maintained Java healthcare applications, implementing business logic with the Spring Framework and Angular.",
+      "Worked with Oracle SQL and PL/SQL, performed unit testing with JUnit and Mockito, and fixed production issues and defects."]],
+    ["job","Lead Engineer \u2014 Prime Network, Cisco","HCL Technologies Ltd., Chennai","Aug 2016 \u2013 Feb 2020",[
+      "Developed enhancements for network management applications, implementing business requirements in Java and Spring against an Oracle database.",
+      "Improved code quality using SonarQube and JaCoCo, and took part in production support."]]
+  ]},
+  {h:"Education", b:[["p","Master of Computer Applications \u2014 Jawaharlal Nehru Technological University."]]}
+]},
+
+77: {file:"Girish_Kumar_P.pdf", title:"Senior Java Backend Developer | Spring Boot \u00b7 Microservices \u00b7 AWS",
+  contact:"Chennai, India (open to relocation) \u00b7 +91 9677231645 \u00b7 girishkumar1645@gmail.com",
+  sections:[
+  {h:"Professional summary", b:[["p","Senior backend developer with nine years of IT experience, seven and a half of it in Java, specialising in Java and Spring Boot microservices on AWS. Has led distributed teams, driven cloud migrations and built reusable engineering platforms in Agile and Scrum environments, with a growing focus on mentoring and technical architecture."]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Languages and backend","Java, Spring Boot, microservices, REST APIs, Apache Kafka, Hibernate, Struts"],
+    ["Cloud and infrastructure","AWS (EC2, IAM, RDS, CloudWatch, Lambda, S3, CodeDeploy, security groups, Secrets Manager), Azure SQL, Terraform"],
+    ["DevOps","CI/CD pipelines, Jenkins, Docker, Git/GitHub, Maven, Gradle, Nexus/JFrog Artifactory, UrbanCode Deploy, OneOps"],
+    ["Database and testing","Oracle 12c, PostgreSQL on AWS RDS; JUnit, Mockito, Cucumber with Gherkin"],
+    ["Methodologies","Agile/Scrum, SAFe"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Senior Java Developer \u2014 BFSI, and earlier Backend Developer \u2014 Healthcare","UST","Oct 2022 \u2013 present",[
+      "Led and mentored a team of five junior and mid-level developers in Agile and Scrum, conducting code reviews and enforcing practice, reporting 95% on-time sprint delivery.",
+      "Worked on the API and orchestration layer of a financial services platform, building REST APIs and microservices in Java and Spring Boot deployed on AWS Lambda serving millions of requests a day.",
+      "Handled user data validation and request orchestration before secure handoff to third-party payment providers, ensuring data integrity and compliance across service boundaries.",
+      "Developed behaviour-driven test suites in Cucumber and Gherkin with business stakeholders to validate acceptance criteria before release.",
+      "Performed an end-to-end migration of secrets management from HashiCorp Vault to AWS Secrets Manager with no disruption.",
+      "Migrated applications from a shared AWS account to dedicated per-application accounts, and designed least-privilege IAM roles and policies across services.",
+      "Identified duplicated validation and exception-handling logic across microservices and led the effort to consolidate it into reusable internal Java libraries published to a private artifact repository.",
+      "Implemented Apache Kafka in place of AWS SQS for high-volume event-driven communication, reporting an 80% reduction in message processing time.",
+      "Built custom Claude AI skills to identify vulnerable JAR dependencies automatically, reporting a 30% cut in manual dependency-audit workload.",
+      "In the earlier healthcare product role: built Java and Spring Boot services on the Apache Artemis message broker for asynchronous messaging, developed Spring Boot REST APIs with Gradle, and migrated the build system from Maven to Gradle."]],
+    ["job","Backend Developer \u2014 Retail","Mphasis Ltd.","Sep 2021 \u2013 Oct 2022",[
+      "Provided Java development support for large-scale enterprise applications, delivering features and production fixes.",
+      "Built and maintained services in a microservices architecture using a service registry and RestTemplate for inter-service communication.",
+      "Wrote and maintained Jenkins CI/CD build scripts, and led the conversion of a legacy Ant project to Gradle."]],
+    ["job","Backend Developer \u2014 Retail","TCS","Jan 2017 \u2013 Sep 2021",[
+      "Led a team of six developers to deliver a timebound enterprise platform project, coordinating priorities and code quality.",
+      "Built Spring Framework applications exposing REST and SOAP APIs supporting order and inventory management.",
+      "Worked within IBM WebSphere Commerce, contributing to microservices-based enhancements, and handled SOAP request processing and object mapping for CRUD operations against relational databases."]]
+  ]},
+  {h:"Education and certifications", b:[["p","B.E. Computer Science \u2014 SRM Valliammai Engineering College, 2016, CGPA 7.23. SAFe 5 Practitioner; Agile Ways of Working (TCS); AWS Certified Cloud Practitioner, 2025."]]}
+]},
+
+78: {file:"Rajesh_Kannan_R.docx", title:"Technical Architect and Team Lead | Java 21 \u00b7 Spring Boot 3.x \u00b7 Microservices",
+  contact:"rajesh_mathi2000@yahoo.com \u00b7 9176008112",
+  sections:[
+  {h:"Professional summary", b:[["ul",[
+    "Technical architect and team lead with twenty years architecting, designing and delivering enterprise applications across banking, insurance, payments and enterprise automation. Specialises in Java 21, Spring Boot 3.x, microservices, cloud-native development and system modernisation, working both as a hands-on individual contributor and as a technical leader.",
+    "Architecture: designed and implemented scalable microservices architectures, migrated legacy applications into RESTful Spring Boot solutions, and modernised systems with Docker, Kubernetes and Kafka.",
+    "Leadership: led teams of up to twenty engineers, provided architectural guidance, conducted design and code reviews, and mentored developers on microservices and DevOps practice.",
+    "Modernisation: executed programmes including a twenty-plus microservices migration from Spring Boot 2.x to 3.x on JDK 21, and Struts to REST APIs.",
+    "Client engagement: onsite work with Deutsche Bank in Germany, Western Union, NetSpend and the World Bank in the USA for requirement analysis, design walkthroughs and solution delivery."
+  ]]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Languages and frameworks","Java 21, SQL; Spring Boot 3.x, Spring 6, Hibernate 6, JPA, Spring Data, Spring Batch"],
+    ["Architecture","Microservices, Docker, Kubernetes, Kafka, REST APIs; GoF and microservices design patterns"],
+    ["Databases","Oracle, MariaDB, MongoDB, PostgreSQL"],
+    ["Tools and DevOps","Git, Maven, JUnit, Mockito, SonarQube, Jenkins, Bitbucket"],
+    ["Legacy","Struts2, EJB, WebLogic, WebSphere, JMS, SOAP web services"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Technical Architect","Vinga Software Solutions, group of Sri Mookambika Infosolutions, Madurai","Sep 2024 \u2013 Jun 2025",[
+      "Designed and implemented a scalable microservices architecture using Spring Boot 3.x, Kafka and Docker/Kubernetes.",
+      "Led the migration of twenty-plus services from Spring Boot 2.x to 3.x on JDK 21.",
+      "Defined design standards and mentored a team of ten developers on microservices patterns, coding practice and DevOps adoption."]],
+    ["job","Engineering Manager / Technical Lead","Hapag-Lloyd Technology Center, Chennai","Jun 2023 \u2013 Aug 2023",[
+      "Led technical discussions for enterprise-scale logistics solutions."]],
+    ["job","R&D Manager","Behind Force Tech Solutions, Chennai","Feb 2020 \u2013 Nov 2022",[
+      "Directed the technology migration for Qatar Insurance Corporation from Struts to REST APIs.",
+      "Designed and implemented multi-factor authentication and a centralised Quartz scheduler admin.",
+      "Architected and implemented a document management system on MongoDB.",
+      "Evaluated tools and technologies, coordinated with vendors and led proofs of concept for enterprise adoption."]],
+    ["job","Senior Tech Lead","HCL Technologies, Chennai","Sep 2013 \u2013 Feb 2020",[
+      "Led development for Bank of Ireland PSD2, delivering secure open banking APIs for European regulatory compliance.",
+      "Led development of scorecard and credit risk monitoring applications for Deutsche Bank wealth management and credit risk systems.",
+      "Led onsite-offshore delivery across Germany and India, coordinating ten-plus engineers."]],
+    ["job","Lead \u2014 Development","Opus Software Solutions, Chennai","Sep 2011 \u2013 Sep 2013",[
+      "Designed and developed SOAP web services for Western Union enabling customer data unification.",
+      "Delivered the Visa Direct payment solution for NetSpend prepaid cards, coordinating with onsite US teams."]],
+    ["job","Senior Systems Analyst","CrimsonLogic India Pvt Ltd, Bangalore","Mar 2006 \u2013 Jul 2011",[
+      "Led development of enterprise reusable components: an authentication framework, a reporting service and a portal framework.",
+      "Managed and mentored a team of twenty-plus developers."]],
+    ["job","Earlier roles","Satyam Computer Services (client: World Bank, USA); Tata Consultancy Services (client: Standard Chartered Bank)","2004 \u2013 2006",[
+      "Developed loan management and reporting modules in Java and XML for the World Bank.",
+      "Contributed to the STS re-architecture project for Standard Chartered Bank."]]
+  ]},
+  {h:"Education", b:[["p","B.E. Electronics and Communication Engineering. The CV gives neither institution nor year."]]}
+]},
+
+79: {file:"Prakash_V.docx", title:"Java Architect | Microservices \u00b7 Spring Boot \u00b7 AWS \u00b7 Modernization",
+  contact:"Chennai, India \u00b7 9884802130 \u00b7 penprakash@gmail.com",
+  sections:[
+  {h:"Executive profile", b:[["ul",[
+    "Java architect with around twenty years across enterprise architecture, system design, Java/J2EE, Spring, REST services, microservices, cloud and DevOps, and technical leadership.",
+    "Eighteen-plus years in Java/J2EE, ten-plus in REST services and five-plus in Spring Boot and microservices, combining legacy expertise with modern architecture practice.",
+    "Strong in HLD and LLD, solution design, application modernisation, non-functional requirements, performance engineering, production support, technical review and Agile delivery.",
+    "AI-assisted delivery with Amazon Q, GitLab Duo, Claude and Kiro.",
+    "The CV states target roles of Java Architect, Technical Architect, Application Architect and Microservices Architect."
+  ]]]},
+  {h:"Technology stack", b:[["kv",[
+    ["Java/J2EE","Core Java, JDBC, JSP, Servlets, EJB, collections"],
+    ["Frameworks","Spring Boot, Spring, Spring MVC, Hibernate, JPA, iBATIS, Struts 2"],
+    ["Architecture and APIs","Microservices, REST, SOAP, XML, WSDL, API gateway and orchestration, MVC"],
+    ["Cloud and DevOps","AWS, Jenkins, GitHub, GitLab, Bitbucket, Ant, Hudson"],
+    ["Data and observability","Oracle, MySQL, PostgreSQL, DB2, Elasticsearch, ELK, Kibana, Logstash"],
+    ["Tools","JUnit, JBoss, Tomcat, IntelliJ IDEA, Eclipse, STS, SoapUI, JIRA, Confluence, draw.io"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Java Architect \u2014 Telecom, Spectrum Account (Infosys)","O2F Info Solutions","Oct 2025 \u2013 Apr 2026",[
+      "Provided architecture, design, development and production support for an enterprise billing-management application on Spring Boot microservices and Oracle.",
+      "Converted business requirements into technical solution approaches, HLD and LLD, and implementation tasks.",
+      "Designed microservice orchestration using Spring Boot and gateways.",
+      "Led code and merge-request reviews, and collaborated with client technical leads and product owners.",
+      "Used Amazon Q to accelerate unit-test preparation, and supported Agile planning, story decomposition and estimation."]],
+    ["job","Associate Manager \u2014 Software Engineering / Java Architect","DXC Technology","Apr 2019 \u2013 Nov 2024",[
+      "Guardian Anytime: contributed to modernisation of an enterprise platform from Spring MVC portlets and JSP toward Spring Boot and React JS, providing migration design, technical analysis, HLD and LLD.",
+      "Implemented microservices and DAO components using iBATIS, and handled non-functional requirements, code review, Agile planning, deployment support and production testing.",
+      "eBayLink Order (Apr 2020 \u2013 Aug 2023, as Technical Lead): designed Spring Boot automation for incremental JSON and CSV loading into Elasticsearch through Logstash, developed scheduled Spring Boot jobs for Linux, and created error and GMV reporting workflows with Kibana visualisations."]],
+    ["job","Architect and Technical Lead \u2014 Online Dispute Resolution product","Modria India Pvt Ltd","Oct 2013 \u2013 Jan 2019",[
+      "Provided architecture and technical leadership for a cloud-based dispute-resolution platform supporting configurable mediation, arbitration and jury workflows.",
+      "Led application architecture, design, development, support, DevOps and performance engineering.",
+      "Designed configurable, policy-driven workflows, and handled NFRs, solution approach, HLD and LLD, implementation planning and code review."]],
+    ["job","Technical Lead and Team Lead","Wisdom Infotech Pvt Ltd","Feb 2011 \u2013 Sep 2013, and May 2008 \u2013 Jan 2010",[
+      "HeartFelt Celebrations (May 2012 \u2013 Sep 2013): designed the architecture for a multi-tenant application, prepared HLD and LLD, and led J2EE MVC development and Hibernate persistence design.",
+      "BankServ DNC and DNC-Proxy (Jun 2011 \u2013 Jun 2012): designed HLD, LLD and architecture for a C++/Java client-server solution, designed queue-based concurrent processing with FutureTask, ExecutorService and Callable, designed Oracle components and a proxy layer to reduce migration impact, and led a five-member team.",
+      "Card Processing Gateway (Feb 2011 \u2013 Jun 2011): designed a middleware web-service gateway for card transactions and Hypercom integration, implemented SOAP services with JBossWS-CXF and XSD validation, applied the factory pattern for multiple payment processors, and led a three-member team.",
+      "DepositNow Review and Repair (Oct 2009 \u2013 Jan 2010) and DepositNow (May 2008 \u2013 Sep 2009): layered architecture with business delegate, session facade, business service, DAO and interceptor patterns, Oracle data access, AJAX/JSON UI and JUnit tests."]],
+    ["job","Software Engineer / Team Lead \u2014 Community2TM","Sparta Social Networks","Dec 2005 \u2013 May 2008",[
+      "Took part in architecture design and the full lifecycle for customisable social-networking applications.",
+      "Implemented business and persistence layers using EJB, Spring and Hibernate, and supported REST and API integration.",
+      "Led task allocation, estimation, client coordination, code review and production issue resolution."]],
+    ["job","Software Developer \u2014 nOptics","Turakhia Optics, India","Oct 2004 \u2013 Dec 2005",[
+      "Designed and developed inventory, customer, billing and account-management components, with an EJB business layer, JDBC data layer, reporting and export, and JNDI service lookup."]]
+  ]},
+  {h:"Education", b:[["p","Master of Computer Application \u2014 Tamil Nadu, India. The CV gives neither institution nor year."]]}
+]},
+
+80: {file:"Sekar_T.pdf", title:"Senior Associate | Angular \u00b7 Spring Boot \u00b7 Spring AI",
+  contact:"pts.sekar@gmail.com \u00b7 +91 7010169758 \u00b7 Coimbatore, Tamil Nadu, India",
+  sections:[
+  {h:"Summary", b:[["ul",[
+    "Nine and a half years designing, developing and maintaining enterprise web applications using Java, Spring Boot, Hibernate, JPA, RESTful APIs, Angular, TypeScript, JavaScript, HTML5, CSS3, Oracle, MS SQL Server and a microservices architecture.",
+    "Object-oriented programming, software design principles and design patterns for scalable, secure, high-performance enterprise applications.",
+    "Developing RESTful microservices with Spring Boot and integrating Angular frontends.",
+    "Foundational knowledge and hands-on exposure to generative AI including Spring AI, retrieval-augmented generation, LangChain, prompt engineering, large language models and vector databases (ChromaDB).",
+    "Oracle and SQL Server database design, query optimisation, performance tuning and Hibernate/JPA data access.",
+    "Unit testing with Karma and Jasmine, debugging, troubleshooting and performance optimisation across the lifecycle.",
+    "Analysing business requirements, translating them into technical solutions, mentoring junior developers and coordinating development activities."
+  ]]]},
+  {h:"Technical skills", b:[["kv",[
+    ["Languages","TypeScript, Java, JavaScript, HTML5, SCSS, CSS"],
+    ["Frameworks","Angular 16+, Spring Boot, Spring AI, Hibernate, JPA, Jasmine"],
+    ["Libraries","RxJS, NGRX, Kafka, Material UI"],
+    ["Databases","Oracle, MS SQL Server"],
+    ["Tools and cloud","Postman, Git, Jira, Jenkins, Docker; AWS EC2, S3, Lambda"],
+    ["IDE","Visual Studio Code, IntelliJ IDEA, GitHub Copilot"]
+  ]]]},
+  {h:"Professional experience", b:[
+    ["job","Senior Associate","Cognizant Technology Solutions, Coimbatore","Mar 2026 \u2013 Dec 2026",[
+      "Developed a single-page web application in Angular 21, TypeScript, HTML/CSS, Java and Spring Boot giving users access to company resources.",
+      "Gathered requirements from clients and performed requirement analysis.",
+      "Built reusable UI components and shared libraries to improve maintainability.",
+      "Integrated REST APIs for policy quotations, premium calculations, customer onboarding and policy management.",
+      "Provided guidance and support to mentees."]],
+    ["job","Senior Software Engineer","Bosch Global Software Technologies, Coimbatore","Mar 2023 \u2013 Feb 2026",[
+      "Developed a single-page web application in Angular 20, TypeScript, HTML/CSS, Java and Spring Boot.",
+      "Integrated an AI tool with the application using Spring AI.",
+      "Integrated with Ollama running Mistral for AI-based decision-making.",
+      "Gathered requirements from clients and provided guidance to mentees."]],
+    ["job","Senior Software Developer","UST Global Technologies (Bosch), Coimbatore","Apr 2021 \u2013 Feb 2023",[
+      "Developed a single-page web application in Angular, TypeScript, HTML/CSS, Java and Spring Boot.",
+      "Gathered requirements, collaborated with cross-functional teams on new features and wrote unit and integration tests."]],
+    ["job","Software Engineer","TCS (Future Focus Info Tech), Kochi","Sep 2020 \u2013 Apr 2021",[
+      "Developed scalable web applications using Angular and Node.js, following practice for coding, security and performance."]],
+    ["job","Junior Software Developer","Raster Images Private Ltd, Salem","Jul 2017 \u2013 Aug 2020",[
+      "Developed and maintained web applications in Angular and Spring Boot using TypeScript, JavaScript, HTML, CSS and SCSS.",
+      "Implemented REST APIs and integrated them with front-end components, and wrote unit and integration tests."]]
+  ]},
+  {h:"Project", b:[["ul",[
+    "Gerber Life Insurance, College Plan and Guaranteed Life Insurance, as full stack developer: a web insurance platform letting customers explore, compare and purchase policies online, covering policy selection, premium calculation, customer information capture, document verification, payment integration and policy issuance, with self-service for policy management, beneficiary updates, premium payments and status tracking under insurance regulation. Angular, Java, Spring Boot, Oracle, Jenkins and Docker."
+  ]]]},
+  {h:"Education and achievements", b:[["p","Bachelor\u2019s degree in Information Technology \u2014 Kongu Engineering College, Erode, 2013\u20132016. Diploma in Computer Technology \u2014 Thiagarajar Polytechnic College, Salem, 2011\u20132013. Won a Best Innovation Award for a retrieval-augmented generation application retrieving information from PDF documents using large language models."]]}
 ]}
 };

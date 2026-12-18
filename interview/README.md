@@ -9,7 +9,7 @@ Two deliverables that share one source of truth.
 | File | What it is |
 |---|---|
 | `pipeline_page.html` | The page: candidate list, filters, drawer, Round 1 sheet, export |
-| `pipeline_resumes.js` | All 72 resumes, transcribed into structured sections |
+| `pipeline_resumes.js` | All 80 resumes, transcribed into structured sections |
 | `pipeline_questions.js` | 90 Round 1 questions with expected answers, plus the per-candidate stream map |
 | `pipeline_fonts.js` | Poppins 400 and 500, subset to the glyphs the resumes use, base64 for jsPDF |
 | `pipeline_bundle.js` | Builds the candidate pack: the workbook and the typeset resume PDFs |
@@ -34,7 +34,7 @@ map in `pipeline_page.html` carries the exceptions; everyone else is recorded as
 the day their batch arrived.
 
 Three ways to use it: the **Added on** facet in Refine, the **Added today** chip — which
-tracks the newest date in the data and relabels itself to `Added 8-Dec-2026` once the day
+tracks the newest date in the data and relabels itself to `Added 18-Dec-2026` once the day
 passes — and **Most recently added** in the sort menu. The column is `Added On` in the
 export picker and column X of the workbook.
 
@@ -57,6 +57,11 @@ wins for that candidate. Changing the seed moves only the candidates nobody has 
 copy of what candidates send. Identity document numbers, dates of birth, marital status and
 family names are left out of the transcription even where the source CV carries them — see
 Dhanaraj (40) and action a144. The professional record is reproduced in full.
+
+The same rule covers protected characteristics. Seshu (76) states a disability on his CV;
+it is not transcribed. He is entitled to disclose it, but putting it in front of an
+interview panel is a different act and can only colour the reading of his record. If he
+reaches offer stage, workplace adjustments are a conversation for HR to have with him.
 
 ### The candidate pack
 
@@ -110,18 +115,18 @@ their own view.
 - CTC, ECTC and Offered CTC are **INR lakhs per annum**; dates are `DD-MMM-YY`.
 - `Days to LWD` is negative once the last working day has passed, measured against the
   as-on date in `Summary!B4` — the single input cell.
-- Commercials are captured for all 72. Where a candidate gives a **notice period but no
+- Commercials are captured for all 80. Where a candidate gives a **notice period but no
   exit date**, availability reads "Notice period only" and shows the notice rather than
   pretending a date is known.
 
 ## Where the pipeline stands
 
-72 candidates, all from IKrux Engineering — 6 submitted 5-Sep-2026, 17 on 21-Sep-2026, 2 on
+80 candidates, all from IKrux Engineering — 6 submitted 5-Sep-2026, 17 on 21-Sep-2026, 2 on
 8-Oct-2026, 5 on 22-Oct-2026, 3 on 23-Oct-2026, 4 on 30-Oct-2026, 9 on 17-Nov-2026, 4 on
-23-Nov-2026, 2 on 27-Nov-2026, 6 on 28-Nov-2026, 3 on 30-Nov-2026 and 11 on 8-Dec-2026.
-Seven roles: Technical Consultant, Technology Lead, Senior Software Engineer, Technical
-Project Manager, Process Manager, Application Support and Engineering Manager. All 72 have a
-CV on file and a verdict against it. 214 open actions.
+23-Nov-2026, 2 on 27-Nov-2026, 6 on 28-Nov-2026, 3 on 30-Nov-2026, 11 on 8-Dec-2026 and 8 on
+14-Dec-2026. Seven roles: Technical Consultant, Technology Lead, Senior Software Engineer,
+Technical Project Manager, Process Manager, Application Support and Engineering Manager.
+All 80 have a CV on file and a verdict against it. 236 open actions.
 
 The 23-Oct row was headed `Technology Consultant`; confirmed as the same opening as Technical
 Consultant and merged into it. The band gap is still open (a109): SL 1–8 are 14–15 years at
@@ -223,3 +228,25 @@ Headline findings:
 - **The location field has now been wrong in four consecutive batches.** Five of the eleven
   on 8-Dec differ from the row — Bengaluru, Chennai and Vellore against recorded Chennai,
   Coimbatore and Salem. a212 escalates it beyond the account manager.
+- **The Engineering Manager opening has now had four slates and nineteen candidates, and not
+  one has met the brief as written** — twelve years with four leading, on Java, Azure, React
+  and Node. The 14-Dec four make the point sharply: **Prakash (79)** ends his CV with a
+  "Target Roles" list that does not include Engineering Manager; **Sekar (80)** is an Angular
+  frontend developer whose only leadership line is "Provided individualized guidance and
+  support to mentees", repeated in four roles; **Rajesh (78)** has twenty years of real
+  architecture and has worked twelve of the last forty-nine months; and **Girish (77)** is
+  titled Senior Java Backend Developer on his own CV. Either the bar moves or IKrux is
+  re-briefed in writing. Action a234.
+- **Karthikeyan (74)** has the strongest stack in the 14-Dec batch and the only genuine Azure
+  in it — banking microservices with the saga pattern, double-entry ledgers and maker-checker
+  approvals — but his row's last working day contradicts his CV (a215), he has had four
+  employers in three years, and he has been enrolled in a full-time MCA throughout (a217).
+- **Girish (77)** is the most interesting engineer of the eight despite being mis-levelled:
+  a Vault-to-Secrets-Manager migration, shared-to-dedicated AWS account separation,
+  least-privilege IAM, and consolidating duplicated cross-service logic into shared libraries.
+  That last instinct is rare in this pipeline.
+- **Seshu (76)** has the cleanest employment record of the eight — ten unbroken years, three
+  employers — and the thinnest CV in the whole pipeline: ten years described in bullets like
+  "Fixed application defects". A screening call will settle which it is (a232).
+- **Six of the eight were already out of work when submitted**, Rajesh for eighteen months and
+  Prakash for eight. Only Sathish and Girish are serving notice (a235).

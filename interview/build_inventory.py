@@ -14,7 +14,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(os.path.join(HERE, "data.json"), encoding="utf-8"))
 OUT = "/home/user/my_utilties/interview/Interview_Inventory.xlsx"
-ASON = dt.date(2026, 12, 8)
+ASON = dt.date(2026, 12, 18)
 
 F = "Arial"
 NAVY, BAND2, BAND3, BAND4 = "1F3864", "2E75B6", "548235", "7030A0"
@@ -425,7 +425,9 @@ meas = [("Submitted 5 Sep 2026", '=COUNTIF(%s,"5-Sep-2026")' % RNG("Date")),
         ("Submitted 30 Nov 2026", '=COUNTIF(%s,"30-Nov-2026")' % RNG("Date")),
         ("Submitted 8 Dec 2026", '=COUNTIF(%s,"8-Dec-2026")' % RNG("Date")),
         ("Added to the list 30 Nov 2026", '=COUNTIF(%s,"30-Nov-2026")' % RNG("Added on")),
+        ("Submitted 14 Dec 2026", '=COUNTIF(%s,"14-Dec-2026")' % RNG("Date")),
         ("Added to the list 8 Dec 2026", '=COUNTIF(%s,"8-Dec-2026")' % RNG("Added on")),
+        ("Added to the list 18 Dec 2026", '=COUNTIF(%s,"18-Dec-2026")' % RNG("Added on")),
         ("CTC and ECTC captured", '=COUNT(%s)' % RNG("CTC")),
         ("Commercials not yet captured", '=$B$5-COUNT(%s)' % RNG("CTC")),
         ("Holding a competing offer", '=$B$5-COUNTIF(%s,"No")-COUNTIF(%s,"Not captured")' % (RNG("Offers"), RNG("Offers"))),

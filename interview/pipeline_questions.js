@@ -92,7 +92,14 @@ var QSTREAM = {
   62:{s:"java", l:"senior"}, 63:{s:"java", l:"senior"}, 64:{s:"java", l:"senior"},
   65:{s:"java", l:"mid"},    66:{s:"java", l:"mid"},    67:{s:"node", l:"mid"},
   68:{s:"java", l:"senior"}, 69:{s:"java", l:"senior"}, 71:{s:"java", l:"mid"},
-  72:{s:"java", l:"mid"}
+  72:{s:"java", l:"mid"},
+
+  /* 14 Dec 2026 batch. Sekar (80) is deliberately absent: he is an Angular
+     frontend developer against an Engineering Manager brief, so no stream
+     here fits until a224 is settled. */
+  73:{s:"java", l:"senior"}, 74:{s:"java", l:"senior"}, 75:{s:"java", l:"mid"},
+  76:{s:"java", l:"senior"}, 77:{s:"java", l:"senior"}, 78:{s:"java", l:"senior"},
+  79:{s:"java", l:"senior"}
 };
 
 var QBANK = [
